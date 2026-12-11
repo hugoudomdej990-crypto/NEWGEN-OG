@@ -1,0 +1,1358 @@
+<!DOCTYPE html><html lang="th" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ทำเนียบสภานักเรียนแยกตามฝ่าย — NEW GEN TNW</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1dd3e3ff8b9d1b94===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#F5C518',
+        'brand-slate': '#5C6D7B',
+        'light-primary': '#745B00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F5C518',
+        'light-on-primary-container': '#3D2F00',
+        'light-secondary': '#50606E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0E2F2',
+        'light-on-secondary-container': '#22323F',
+        'light-tertiary': '#7E5700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FBC15E',
+        'light-on-tertiary-container': '#432C00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2C',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF1',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FA',
+        'light-on-surface': '#111C2C',
+        'light-surface-variant': '#EEE1C7',
+        'light-on-surface-variant': '#4E4633',
+        'light-outline': '#807660',
+        'light-outline-variant': '#D1C5AC',
+        'light-inverse-surface': '#263142',
+        'light-inverse-on-surface': '#EBF1FF',
+        'light-inverse-primary': '#F0C110',
+        'dark-primary': '#FFE5A0',
+        'dark-on-primary': '#3D2F00',
+        'dark-primary-container': '#F5C518',
+        'dark-on-primary-container': '#3D2F00',
+        'dark-secondary': '#B7C9D9',
+        'dark-on-secondary': '#22323F',
+        'dark-secondary-container': '#384956',
+        'dark-on-secondary-container': '#D0E2F2',
+        'dark-tertiary': '#FFE3BB',
+        'dark-on-tertiary': '#432C00',
+        'dark-tertiary-container': '#FBC15E',
+        'dark-on-tertiary-container': '#432C00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081424',
+        'dark-on-background': '#D8E3FA',
+        'dark-surface': '#081424',
+        'dark-surface-dim': '#081424',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1E',
+        'dark-surface-container-low': '#111C2C',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3547',
+        'dark-on-surface': '#D8E3FA',
+        'dark-surface-variant': '#4E4633',
+        'dark-on-surface-variant': '#D1C5AC',
+        'dark-outline': '#9A9078',
+        'dark-outline-variant': '#4E4633',
+        'dark-inverse-surface': '#D8E3FA',
+        'dark-inverse-on-surface': '#263142',
+        'dark-inverse-primary': '#745B00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Anuphan"', 'sans-serif'],
+        'headline': ['"Anuphan"', 'sans-serif'],
+        'title': ['"Anuphan"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Anuphan"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    html, body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+    button, a, select, input, textarea {
+      touch-action: manipulation;
+    }
+    @media (max-width: 767px) {
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .photo-draggable {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes textReveal {
+      0% { opacity: 0; transform: translateY(14px); letter-spacing: 0.03em; filter: blur(2px); }
+      100% { opacity: 1; transform: translateY(0); letter-spacing: -0.01em; filter: blur(0); }
+    }
+    .animate-enter {
+      animation: fadeSlideUp 0.45s cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .font-animate {
+      animation: textReveal 0.65s cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .scroll-card {
+      opacity: 0;
+      transform: translateY(24px) scale(0.985);
+      transition: opacity 0.5s cubic-bezier(0.2, 0, 0, 1), transform 0.5s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.25s ease;
+    }
+    .scroll-card.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    .perspective-stage {
+      perspective: 1200px;
+    }
+    .card-3d {
+      position: relative;
+      transform-style: preserve-3d;
+      will-change: transform;
+      box-shadow:
+        0 18px 38px -14px rgba(15, 23, 42, 0.20),
+        0 6px 14px -4px rgba(15, 23, 42, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.72);
+      transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+    }
+    .card-3d::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: var(--glare-op, 0);
+      background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 20%),
+        rgba(255, 255, 255, 0.34),
+        rgba(255, 255, 255, 0.08) 38%,
+        transparent 65%
+      );
+      transition: opacity 0.25s ease;
+      z-index: 2;
+    }
+    .card-3d:hover {
+      box-shadow:
+        0 28px 54px -16px rgba(15, 23, 42, 0.28),
+        0 10px 22px -6px rgba(15, 23, 42, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    }
+    .card-3d-active {
+      transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0px)) scale(var(--sc, 1));
+    }
+    .card-3d-lift {
+      transform: translateZ(18px);
+      box-shadow: 0 10px 20px -6px rgba(15, 23, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+    .photo-spotlight {
+      background:
+        radial-gradient(circle at 50% 15%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.12) 48%, rgba(15, 23, 42, 0.08) 100%);
+      box-shadow: inset 0 0 28px rgba(15, 23, 42, 0.10);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-enter, .font-animate { animation: none; }
+      .scroll-card { opacity: 1; transform: none; transition: none; }
+      .card-3d, .card-3d-active, .card-3d-lift { transform: none !important; transition: none !important; }
+      .card-3d::after { display: none; }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-light-primary-container/35 via-light-surface to-light-secondary-container text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Sticky Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand -->
+        <a href="../home/NewGenTnwPortal.html" class="flex items-center gap-gutter-sm group text-left shrink-0">
+          <div class="w-10 h-10 rounded-md overflow-hidden border border-light-outline-variant bg-light-primary-container flex-shrink-0 transition-transform duration-state-change group-hover:scale-105">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdaK7SS0c8Lim5oqgu1K6a3O-e6nt_b1pMoYFZIlLjNjxcLteYBZ1jz2Y8_yMbG0l31c2hEZfXckTjGbEChxWmSSXgRjey1YDatHCwhwMW5qQzp0in12nHpk8xAYj_epUQq1FyKCqbxF87zbA5B4AV2S6GWHX9zXPRZ4QQTxcOgUBc-_xQqo7Mt8G-l9ztn2rSuwAMmWSZSYfapim1wXhnE9d9CSS71ci7tPx-JQXvPNrhyt5p2FIvbjA" alt="โลโก้ NEW GEN TNW" class="w-full h-full object-cover" data-stitch-original-src="f0d9b09909269272===../../uploads/tnw-afb676.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tracking-tight">NEW GEN TNW</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary">สภานักเรียนยุคใหม่</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="เมนูหลัก" class="hidden lg:flex items-center gap-gutter-md">
+          <a href="../home/NewGenTnwPortal.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors whitespace-nowrap">หน้าแรก</a>
+          <a href="../home/NewGenTnwPortal.html#calendar" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors whitespace-nowrap">ปฏิทินกิจกรรม</a>
+          <span class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-gutter-xs whitespace-nowrap">ทำเนียบสภานักเรียน</span>
+          <a href="../home/NewGenTnwPortal.html#consultation" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors whitespace-nowrap">กล่องคำปรึกษาส่วนตัว</a>
+          <a href="../home/NewGenTnwPortal.html#merch" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors whitespace-nowrap">กระเป๋าผ้า TNW</a>
+        </nav>
+
+        <!-- Role Status, Guest Nickname, Theme Switcher & Login -->
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm relative shrink-0">
+          <span id="role-badge" data-component-id="badge-secondary" data-component-type="badge" data-component-variant="status" role="status" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0 whitespace-nowrap">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">visibility</span>
+            <span data-design-text-token="label-sm" id="role-badge-text">ผู้เยี่ยมชม</span>
+          </span>
+
+          <button id="guest-nickname-btn" type="button" aria-label="ตั้งชื่อเล่นผู้เยี่ยมชม" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high active:scale-95 transition-transform shrink-0">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">face</span>
+            <span data-design-text-token="label-lg" id="guest-nickname-label" class="hidden md:inline">ตั้งชื่อเล่น</span>
+          </button>
+
+          <!-- Theme Switcher -->
+          <div class="relative">
+            <button id="theme-menu-btn" type="button" aria-expanded="false" aria-controls="theme-menu-popover" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high active:scale-95 transition-transform shrink-0">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">palette</span>
+              <span data-design-text-token="label-lg" id="theme-current-label" class="hidden sm:inline">สีเหลืองเทา</span>
+            </button>
+
+            <div id="theme-menu-popover" class="hidden absolute right-0 mt-gutter-sm w-52 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm shadow-xl z-50 flex-col gap-gutter-xs">
+              <p class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant">เลือกสีธีมพื้นหลัง</p>
+              <button type="button" data-theme="white" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-light-surface-container-lowest border border-light-outline shrink-0"></span><span>สีขาว</span>
+              </button>
+              <button type="button" data-theme="grey" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-light-secondary border border-light-outline shrink-0"></span><span>สีเทา</span>
+              </button>
+              <button type="button" data-theme="yellow" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-light-primary-container border border-light-outline shrink-0"></span><span>สีเหลือง</span>
+              </button>
+              <button type="button" data-theme="yellow-grey" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-gradient-to-br from-light-primary-container to-light-secondary border border-light-outline shrink-0"></span><span>สีเหลืองเทา</span>
+              </button>
+              <button type="button" data-theme="dark-yellow-grey" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-gradient-to-br from-dark-primary to-dark-surface-container-high border border-light-outline shrink-0"></span><span>เหลืองเทาเข้ม</span>
+              </button>
+              <button type="button" data-theme="black" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-dark-surface border border-light-outline shrink-0"></span><span>สีดำ</span>
+              </button>
+            </div>
+          </div>
+
+          <button id="admin-toggle-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:opacity-90 active:scale-95 transition-transform shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true" id="admin-lock-icon">lock</span>
+            <span data-design-text-token="label-lg" id="admin-toggle-text">เข้าสู่ระบบ</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Quick Navigation -->
+      <nav aria-label="เมนูทางลัดมือถือ" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low/90 px-gutter-md py-gutter-xs flex items-center gap-gutter-xs overflow-x-auto no-scrollbar">
+        <a href="../home/NewGenTnwPortal.html" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">หน้าแรก</a>
+        <a href="../home/NewGenTnwPortal.html#calendar" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">ปฏิทินกิจกรรม</a>
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm whitespace-nowrap shrink-0">ทำเนียบสภา</span>
+        <a href="../home/NewGenTnwPortal.html#consultation" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">กล่องคำปรึกษา</a>
+        <a href="../home/NewGenTnwPortal.html#merch" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">กระเป๋าผ้า TNW</a>
+      </nav>
+    </header>
+
+    <main class="relative flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-section">
+      <!-- Ambient Studio Lighting Orbs -->
+      <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden -z-10">
+        <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-light-primary-container/35 blur-3xl"></div>
+        <div class="absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-light-secondary-container/40 blur-3xl"></div>
+      </div>
+
+      <!-- Page Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl animate-enter">
+        <div>
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shadow-sm mb-gutter-sm">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">groups</span>
+            <span>โครงสร้างสภานักเรียน NEW GEN TNW</span>
+          </div>
+          <h1 id="page-title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance font-animate drop-shadow-sm">ทำเนียบสภานักเรียนแยกตามฝ่าย</h1>
+          <p id="page-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant mt-gutter-xs max-w-prose">
+            เลือกกลุ่มฝ่ายที่ต้องการเพื่อดูรายชื่อ หน้าที่ รูปภาพแบบเต็มตัว และช่องทางติดต่อของพี่ๆ สภา (สภาและแอดมินสามารถลากรูปมาวางหรือใช้นิ้วเลื่อนจัดตำแหน่งรูปได้)
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+          <a href="../home/NewGenTnwPortal.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg shadow-sm hover:bg-light-surface-container-high transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>กลับหน้าหลัก</span>
+          </a>
+          <button id="add-member-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-md hover:opacity-90 active:scale-95 transition-transform">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true" id="add-member-icon">lock</span>
+            <span data-design-text-token="label-lg" id="add-member-label">เพิ่มรายชื่อ (เฉพาะสภา)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- View 1: 4 Department Group Cards -->
+      <section id="department-groups-view" aria-label="กลุ่มฝ่ายสภานักเรียน">
+        <div id="department-groups-grid" class="perspective-stage grid grid-cols-1 md:grid-cols-2 gap-gutter-lg"></div>
+      </section>
+
+      <!-- View 2: Selected Department Members (Vertical Scroll Full-Body Showcase) -->
+      <section id="department-detail-view" class="hidden flex-col gap-gutter-lg" aria-label="รายชื่อสมาชิกในฝ่าย">
+        <div id="dept-detail-header-card" class="card-3d rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg ring-1 ring-light-outline-variant/60 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <button id="back-to-groups-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg shadow-xs hover:brightness-95 active:scale-95 transition-transform shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span>เลือกฝ่ายอื่น</span>
+            </button>
+            <div>
+              <h2 id="active-dept-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface font-animate">ฝ่ายบริหารงานทั่วไป</h2>
+              <p id="active-dept-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">สมาชิกในฝ่ายทั้งหมด</p>
+            </div>
+          </div>
+
+          <button id="add-in-dept-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg shadow-sm hover:brightness-95 active:scale-95 transition-transform shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true" id="add-in-dept-icon">lock</span>
+            <span id="add-in-dept-label">เพิ่มสมาชิกในฝ่ายนี้</span>
+          </button>
+        </div>
+
+        <!-- Vertical Scrolling Full-Body Members Feed -->
+        <div id="dept-members-grid" class="perspective-stage flex flex-col gap-gutter-xl"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-xl border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-3 h-3 rounded-full bg-light-primary-container"></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md">NEW GEN TNW — ทำเนียบสภานักเรียน</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md opacity-80">
+          ติดต่อห้องสภานักเรียน อาคาร 1 ชั้น 1 • เปิดให้บริการทุกวันจันทร์–ศุกร์
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Login Modal (No role/password hints shown) -->
+  <dialog id="admin-login-modal" class="fixed top-20 inset-x-0 mx-auto m-0 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-2xl max-w-md w-[calc(100%-2rem)] backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เข้าสู่ระบบ</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">กรุณากรอกรหัสผ่านสำหรับผู้มีสิทธิ์ใช้งาน</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;admin-login-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="admin-login-form" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">รหัสผ่าน</span>
+        <div class="relative flex items-center">
+          <input id="admin-pin-input" type="password" autocomplete="off" placeholder="กรอกรหัสผ่าน" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-gutter-md pr-12 py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+          <button id="toggle-pin-visibility" type="button" aria-label="แสดง/ซ่อนรหัสผ่าน" class="absolute right-2 w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low inline-flex items-center justify-center">
+            <span id="toggle-pin-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+          </button>
+        </div>
+      </label>
+      <p id="admin-login-error" class="hidden font-body text-label-sm text-light-error">รหัสผ่านไม่ถูกต้อง กรุณาลองใหม่อีกครั้ง</p>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;admin-login-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">ยืนยัน</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Guest Nickname Modal -->
+  <dialog id="nickname-modal" class="fixed top-20 inset-x-0 mx-auto m-0 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-2xl max-w-md w-[calc(100%-2rem)] backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ตั้งชื่อเล่นของคุณ</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">เปลี่ยนหรือลบชื่อเล่นได้ตลอด</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;nickname-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="nickname-form" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ชื่อเล่น</span>
+        <input id="guest-nickname-input" type="text" maxlength="24" placeholder="เช่น น้องมิกซ์ / ม.5/2" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+      </label>
+      <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+        <button id="clear-nickname-btn" type="button" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">ไม่ระบุตัวตน</button>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="document.getElementById(&#39;nickname-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">บันทึก</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Add / Edit Member Modal with Large Full-Body Drag & Drop Photo Zone -->
+  <dialog id="member-modal" class="fixed top-20 inset-x-0 mx-auto m-0 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-2xl max-w-lg w-[calc(100%-2rem)] backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="member-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เพิ่มรายชื่อกรรมการสภา</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ลากรูปเต็มตัวมาวาง หรือแตะเพื่อเลือกรูป</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;member-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="member-form" class="flex flex-col gap-gutter-md">
+      <input id="mem-edit-id" type="hidden">
+
+      <!-- Large Drag & Drop + Touch Reposition Preview -->
+      <div id="modal-photo-dropzone" class="relative rounded-xl border-2 border-dashed border-light-outline bg-light-surface-container-low h-64 flex flex-col items-center justify-center overflow-hidden cursor-pointer hover:border-light-primary transition-colors">
+        <img id="modal-photo-preview" src alt="ตัวอย่างรูปเต็มตัว" class="hidden w-full h-full object-contain photo-draggable">
+        <div id="modal-photo-placeholder" class="flex flex-col items-center text-center p-gutter-md gap-gutter-xs pointer-events-none">
+          <span class="material-symbols-outlined text-display-lg-mobile text-light-primary" aria-hidden="true">add_photo_alternate</span>
+          <p class="font-label text-label-lg text-light-on-surface">ลากรูปเต็มตัวมาวางที่นี่ หรือแตะเพื่อเลือกรูป</p>
+          <p class="font-body text-label-sm text-light-on-surface-variant">รองรับภาพเต็มตัว (เห็นทั้งตัว)</p>
+        </div>
+        <input id="mem-photo-input" type="file" accept="image/*" class="hidden">
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">ชื่อ-นามสกุล</span>
+          <input id="mem-name" type="text" required placeholder="เช่น ภานุพงศ์ วัฒนากูล" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">ฝ่าย</span>
+          <select id="mem-dept" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+            <option value="ฝ่ายบริหารงานทั่วไป">ฝ่ายบริหารงานทั่วไป</option>
+            <option value="ฝ่ายกิจการนักเรียน">ฝ่ายกิจการนักเรียน</option>
+            <option value="ฝ่ายวิชาการ">ฝ่ายวิชาการ</option>
+            <option value="ฝ่ายงบประมาณ">ฝ่ายงบประมาณ</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ตำแหน่ง / หน้าที่</span>
+        <input id="mem-role" type="text" required placeholder="เช่น ประธานสภานักเรียน" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+      </label>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">รายละเอียดหน้าที่รับผิดชอบ</span>
+        <input id="mem-duty" type="text" required placeholder="เช่น ดูแลภาพรวมการดำเนินงานสภา" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+      </label>
+
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">คำแนะนำตัวเอง</span>
+        <input id="mem-bio" type="text" placeholder="เช่น สวัสดีครับ มีอะไรทักมาคุยกันได้เสมอครับ!" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+      </label>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">เบอร์ติดต่อ</span>
+          <input id="mem-phone" type="tel" required placeholder="08X-XXX-XXXX" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">LINE ID</span>
+          <input id="mem-line" type="text" required placeholder="@line.id" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">Instagram (IG)</span>
+          <input id="mem-ig" type="text" placeholder="@instagram.name" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">Facebook</span>
+          <input id="mem-fb" type="text" placeholder="ชื่อ Facebook" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">TikTok</span>
+          <input id="mem-tiktok" type="text" placeholder="@tiktok.name" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">แอปอื่นๆ / Email</span>
+          <input id="mem-other" type="text" placeholder="เช่น X @handle หรือ email" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+        </label>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;member-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">บันทึกข้อมูล</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-gutter-lg right-gutter-md z-50 hidden items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-inverse-surface text-light-inverse-on-surface shadow-lg font-label text-label-lg">
+    <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="toast-message">คัดลอกเรียบร้อย</span>
+  </div>
+
+  <script>
+    // Cross-OS safe <dialog> polyfill
+    if (typeof HTMLDialogElement !== 'undefined') {
+      const origShowModal = HTMLDialogElement.prototype.showModal;
+      const origClose = HTMLDialogElement.prototype.close;
+      HTMLDialogElement.prototype.showModal = function() {
+        try {
+          this.style.top = Math.max(64, (window.scrollY || 0) + 64) + 'px';
+          if (origShowModal) return origShowModal.call(this);
+        } catch (e) {}
+        this.setAttribute('open', 'open');
+        this.style.display = 'block';
+        this.style.zIndex = '60';
+      };
+      HTMLDialogElement.prototype.close = function() {
+        try {
+          if (origClose) return origClose.call(this);
+        } catch (e) {}
+        this.removeAttribute('open');
+        this.style.display = 'none';
+      };
+    }
+
+    let currentRole = 'guest';
+    let guestNickname = '';
+    try { guestNickname = localStorage.getItem('tnw_guest_nickname') || ''; } catch (err) {}
+    let activeDept = null; // null = group view, or department name
+
+    const departments = [
+      {
+        id: 'ฝ่ายบริหารงานทั่วไป',
+        icon: 'account_balance',
+        desc: 'ประสานงานภาพรวมสภานักเรียน การประชุม งานสารบรรณ และการติดต่อฝ่ายบริหารโรงเรียน'
+      },
+      {
+        id: 'ฝ่ายกิจการนักเรียน',
+        icon: 'celebration',
+        desc: 'ดูแลกิจกรรมโรงเรียน กีฬาสี ชมรม ดนตรีพักเที่ยง และสวัสดิการนักเรียน'
+      },
+      {
+        id: 'ฝ่ายวิชาการ',
+        icon: 'menu_book',
+        desc: 'ส่งเสริมการเรียนรู้ ติวหนังสือ กิจกรรมสัปดาห์วิชาการ และแนะแนวการศึกษาต่อ'
+      },
+      {
+        id: 'ฝ่ายงบประมาณ',
+        icon: 'payments',
+        desc: 'วางแผนงบประมาณโครงการ ดูแลรายรับ-รายจ่าย และความโปร่งใสของสภานักเรียน'
+      }
+    ];
+
+    const defaultMembers = [
+      { id: 1, name: 'ภานุพงศ์ วัฒนากูล', role: 'ประธานสภานักเรียน', dept: 'ฝ่ายบริหารงานทั่วไป', duty: 'ดูแลภาพรวมการดำเนินงานสภา และประสานงานกับฝ่ายบริหารโรงเรียน', bio: 'สวัสดีครับน้องๆ ทุกคน มีอะไรอยากให้โรงเรียนดีขึ้น ทักมาคุยกันได้เสมอครับ!', photo: '', posX: 50, posY: 20, phone: '089-412-8831', line: '@panu.tnw', ig: '@panu.tnw', fb: 'Panupong TNW', tiktok: '@panu.council', otherContact: 'panu.tnw@school.ac.th' },
+      { id: 2, name: 'ชญานิศ รัตนวงศ์', role: 'เลขานุการและประชาสัมพันธ์', dept: 'ฝ่ายบริหารงานทั่วไป', duty: 'ดูแลงานสารบรรณ ประชาสัมพันธ์เพจ NEW GEN TNW และพรีออเดอร์กระเป๋าผ้า', bio: 'ติดต่อสอบถามเรื่องกระเป๋าผ้า TNW หรือฝากประชาสัมพันธ์กิจกรรมทักมาได้เลย!', photo: '', posX: 50, posY: 20, phone: '086-901-3345', line: '@chayanit.pr', ig: '@chayanit.pr', fb: 'Chayanit PR TNW', tiktok: '@newgentnw.official', otherContact: 'pr.tnw@school.ac.th' },
+      { id: 3, name: 'ณัฐณิชา ศรีสวัสดิ์', role: 'รองประธานฝ่ายกิจการนักเรียน', dept: 'ฝ่ายกิจการนักเรียน', duty: 'วางแผนตารางกิจกรรมโรงเรียน กีฬาสี และงานเทศกาลตลอดปี', bio: 'สายกิจกรรมตัวจริง ใครมีไอเดียงานสนุกๆ มาแชร์กันได้เลยค่ะ', photo: '', posX: 50, posY: 20, phone: '082-774-1920', line: '@nicha.act', ig: '@nicha.activities', fb: 'Nicha Srisawat', tiktok: '@nicha.tnw', otherContact: '' },
+      { id: 4, name: 'กฤตภาส แสงจันทร์', role: 'หัวหน้าฝ่ายสวัสดิการและกิจการ', dept: 'ฝ่ายกิจการนักเรียน', duty: 'ดูแลกล่องคำปรึกษาส่วนตัว รับฟังปัญหา และความเรียบร้อยในโรงเรียน', bio: 'พร้อมรับฟังทุกเรื่องอย่างเป็นความลับ ไม่ต้องเกรงใจนะครับ', photo: '', posX: 50, posY: 20, phone: '094-228-7109', line: '@krittapas.care', ig: '@krittapas.care', fb: 'Krittapas Care', tiktok: '', otherContact: 'care.tnw@school.ac.th' },
+      { id: 5, name: 'ธนกร วิริยะกุล', role: 'หัวหน้าฝ่ายวิชาการ', dept: 'ฝ่ายวิชาการ', duty: 'จัดกิจกรรมติวเข้มก่อนสอบ สัปดาห์วิชาการ และแนะแนวสายการเรียน', bio: 'อยากให้สภาจัดติววิชาไหน บอกพี่ได้เลยนะครับ!', photo: '', posX: 50, posY: 20, phone: '083-519-2041', line: '@thanakorn.aca', ig: '@thanakorn.study', fb: 'Thanakorn Academic', tiktok: '@tnw.study', otherContact: '' },
+      { id: 6, name: 'ปวริศร์ ใจมั่น', role: 'หัวหน้าฝ่ายงบประมาณ', dept: 'ฝ่ายงบประมาณ', duty: 'จัดทำงบประมาณโครงการ ตรวจสอบบัญชี และสรุปรายงานการเงินสภา', bio: 'พร้อมดูแลงบประมาณทุกโครงการของนักเรียนอย่างโปร่งใสครับ', photo: '', posX: 50, posY: 20, phone: '091-553-0428', line: '@pawarit.fin', ig: '@pawarit.fin', fb: 'Pawarit Jaiman', tiktok: '', otherContact: 'budget.tnw@school.ac.th' }
+    ];
+
+    let members = defaultMembers.slice();
+    try {
+      const saved = localStorage.getItem('tnw_council_members_v2');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed) && parsed.length > 0) members = parsed;
+      }
+    } catch (err) {}
+
+    function saveMembers() {
+      try { localStorage.setItem('tnw_council_members_v2', JSON.stringify(members)); } catch (err) {}
+    }
+
+    function canEditCouncil() {
+      return currentRole === 'council' || currentRole === 'president' || currentRole === 'admin';
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    }
+
+    function fallbackCopy(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch (e) {}
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => {
+          fallbackCopy(text);
+          showToast(msg);
+        });
+      } else {
+        fallbackCopy(text);
+        showToast(msg);
+      }
+    }
+
+    function renderDepartmentGroups() {
+      const grid = document.getElementById('department-groups-grid');
+      grid.innerHTML = departments.map((dept, idx) => {
+        const deptMembers = members.filter(m => m.dept === dept.id);
+        return `
+          <button type="button" onclick="openDepartment('${dept.id}')" style="transition-delay: ${idx * 70}ms;" class="scroll-card card-3d group text-left rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl ring-1 ring-light-outline-variant/60 hover:border-light-primary flex flex-col justify-between gap-gutter-lg">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="card-3d-lift w-14 h-14 rounded-xl bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">${dept.icon}</span>
+              </div>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shadow-xs">
+                ${deptMembers.length} คน
+              </span>
+            </div>
+
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary transition-colors font-animate">${dept.id}</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty">${dept.desc}</p>
+            </div>
+
+            <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-body text-label-sm text-light-on-surface-variant truncate">
+                ${deptMembers.length > 0 ? deptMembers.map(m => m.name.split(' ')[0]).join(', ') : 'ยังไม่มีรายชื่อในฝ่ายนี้'}
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary shrink-0">
+                <span>ดูสมาชิก</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </button>
+        `;
+      }).join('');
+      observeScrollCards();
+      attach3DEffects();
+    }
+
+    function openDepartment(deptId) {
+      activeDept = deptId;
+      document.getElementById('department-groups-view').classList.add('hidden');
+      const detail = document.getElementById('department-detail-view');
+      detail.classList.remove('hidden');
+      detail.classList.add('flex');
+      document.getElementById('active-dept-title').textContent = deptId;
+      const d = departments.find(item => item.id === deptId);
+      document.getElementById('active-dept-subtitle').textContent = d ? d.desc : '';
+      renderDepartmentMembers();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function backToGroups() {
+      activeDept = null;
+      document.getElementById('department-detail-view').classList.add('hidden');
+      document.getElementById('department-detail-view').classList.remove('flex');
+      document.getElementById('department-groups-view').classList.remove('hidden');
+      renderDepartmentGroups();
+    }
+
+    function handleMemberPhotoFile(memberId, file) {
+      if (!file || !file.type.startsWith('image/')) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const m = members.find(item => item.id === memberId);
+        if (!m) return;
+        m.photo = ev.target.result;
+        m.posX = 50;
+        m.posY = 20;
+        saveMembers();
+        renderDepartmentMembers();
+        showToast(`อัปโหลดรูปเต็มตัวของ ${m.name} แล้ว`);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderDepartmentMembers() {
+      if (!activeDept) return;
+      const grid = document.getElementById('dept-members-grid');
+      const list = members.filter(m => m.dept === activeDept);
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-display-lg-mobile text-light-secondary" aria-hidden="true">person_search</span>
+            <p class="font-title text-title-lg text-light-on-surface">ยังไม่มีรายชื่อใน ${activeDept}</p>
+            <p class="font-body text-body-md text-light-on-surface-variant">กรรมการสภาหรือแอดมินสามารถกดปุ่ม "เพิ่มสมาชิกในฝ่ายนี้" เพื่อเพิ่มรายชื่อได้เลย</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = list.map((m, idx) => {
+        const posX = typeof m.posX === 'number' ? m.posX : 50;
+        const posY = typeof m.posY === 'number' ? m.posY : 20;
+        const contacts = [
+          m.phone ? { label: 'เบอร์โทร', val: m.phone, icon: 'call', badgeClass: 'bg-light-secondary-container text-light-on-secondary-container', mono: true } : null,
+          m.line ? { label: 'LINE', val: m.line, icon: 'chat_bubble', badgeClass: 'bg-light-primary-container text-light-on-primary-container', mono: true } : null,
+          m.ig ? { label: 'Instagram', val: m.ig, icon: 'photo_camera', badgeClass: 'bg-light-tertiary-container text-light-on-tertiary-container', mono: true } : null,
+          m.fb ? { label: 'Facebook', val: m.fb, icon: 'public', badgeClass: 'bg-light-secondary-container text-light-on-secondary-container', mono: false } : null,
+          m.tiktok ? { label: 'TikTok', val: m.tiktok, icon: 'music_note', badgeClass: 'bg-light-surface-container-high text-light-on-surface', mono: true } : null,
+          m.otherContact ? { label: 'ช่องทางอื่น', val: m.otherContact, icon: 'alternate_email', badgeClass: 'bg-light-surface-container-high text-light-on-surface', mono: false } : null
+        ].filter(Boolean);
+
+        return `
+          <article style="transition-delay: ${Math.min(idx, 5) * 60}ms;" class="scroll-card card-3d grid grid-cols-1 lg:grid-cols-12 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden ring-1 ring-light-outline-variant/60">
+            <!-- Left: Large Full-Body Photo Container + Studio Spotlight + Drag & Drop / Touch Reposition -->
+            <div data-member-drop="${m.id}" class="lg:col-span-5 relative h-96 lg:h-[28rem] bg-light-surface-container-low photo-spotlight border-b lg:border-b-0 lg:border-r border-light-outline-variant flex items-center justify-center overflow-hidden">
+              ${m.photo
+                ? `<img src="${m.photo}" alt="รูปเต็มตัวของ ${m.name}" data-photo-drag="${m.id}" style="object-position: ${posX}% ${posY}%;" class="w-full h-full object-contain bg-light-secondary-container/20 photo-draggable drop-shadow-md ${canEditCouncil() ? 'cursor-grab active:cursor-grabbing' : ''}">`
+                : `<div class="flex flex-col items-center justify-center text-center p-gutter-lg gap-gutter-sm">
+                     <div class="card-3d-lift w-28 h-28 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+                       <span class="material-symbols-outlined text-display-lg-mobile" aria-hidden="true">accessibility_new</span>
+                     </div>
+                     <p class="font-label text-label-lg text-light-on-surface-variant">${canEditCouncil() ? 'ลากรูปเต็มตัวมาวางที่นี่ หรือกดอัปโหลดรูป' : 'ยังไม่มีรูปเต็มตัว'}</p>
+                   </div>`
+              }
+
+              ${canEditCouncil() ? `
+                <div class="absolute bottom-gutter-sm inset-x-gutter-sm flex items-center justify-between gap-gutter-xs z-10">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-inverse-surface/85 text-light-inverse-on-surface font-body text-label-sm shadow-sm">
+                    ${m.photo ? 'ใช้นิ้วลากรูปเพื่อจัดตำแหน่งได้' : 'ลากรูปมาวางได้'}
+                  </span>
+                  <label class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shadow-md cursor-pointer hover:brightness-95 active:scale-95 transition-transform">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">add_a_photo</span>
+                    <span>${m.photo ? 'เปลี่ยนรูป' : 'ใส่รูปเต็มตัว'}</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="if(this.files[0]) handleMemberPhotoFile(${m.id}, this.files[0])">
+                  </label>
+                </div>
+              ` : ''}
+            </div>
+
+            <!-- Right: Member Info + All Contact Apps Beside Photo -->
+            <div class="lg:col-span-7 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container/60 text-light-on-primary-container font-label text-label-sm shadow-xs mb-gutter-xs">${m.dept}</span>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface font-animate">${m.name}</h3>
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-light-primary font-animate">${m.role}</p>
+                  </div>
+                  ${canEditCouncil() ? `
+                    <div class="flex items-center gap-gutter-xs shrink-0">
+                      <button type="button" onclick="openMemberModal(${m.id})" aria-label="แก้ไข" class="w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface inline-flex items-center justify-center hover:bg-light-surface-container-high shadow-xs">
+                        <span class="material-symbols-outlined text-label-lg">edit</span>
+                      </button>
+                      ${currentRole === 'admin' ? `
+                        <button type="button" onclick="deleteMember(${m.id})" aria-label="ลบ" class="w-9 h-9 rounded-full bg-light-error-container text-light-on-error-container inline-flex items-center justify-center shadow-xs">
+                          <span class="material-symbols-outlined text-label-lg">delete</span>
+                        </button>
+                      ` : ''}
+                    </div>
+                  ` : ''}
+                </div>
+
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">${m.duty}</p>
+                ${m.bio ? `<p class="rounded-lg bg-light-surface-container-low border border-light-outline-variant/60 px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface text-pretty shadow-xs">“${m.bio}”</p>` : ''}
+              </div>
+
+              <!-- All Contact Apps Grid -->
+              <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-lg text-light-on-surface flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">contacts</span>
+                    <span>ช่องทางติดต่อทุกแอป</span>
+                  </span>
+                  ${canEditCouncil() ? `<button type="button" onclick="openMemberModal(${m.id})" class="font-label text-label-sm text-light-primary hover:underline">+ แก้ไขช่องทางติดต่อ</button>` : ''}
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                  ${contacts.map(c => `
+                    <div class="flex items-center justify-between gap-gutter-xs rounded-lg bg-light-surface-container-low border border-light-outline-variant/70 px-gutter-sm py-gutter-xs shadow-xs">
+                      <div class="flex items-center gap-gutter-xs min-w-0">
+                        <span class="w-7 h-7 rounded-md ${c.badgeClass} inline-flex items-center justify-center shadow-xs shrink-0">
+                          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">${c.icon}</span>
+                        </span>
+                        <div class="min-w-0">
+                          <div class="font-label text-label-sm text-light-on-surface-variant leading-tight">${c.label}</div>
+                          <div class="${c.mono ? 'font-mono text-mono-md' : 'font-body text-body-md'} text-light-on-surface truncate">${c.val}</div>
+                        </div>
+                      </div>
+                      <button type="button" onclick="copyText('${c.val.replace(/'/g, "\\'")}', 'คัดลอก ${c.label}: ${c.val.replace(/'/g, "\\'")} แล้ว')" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-primary-container hover:text-light-on-primary-container font-label text-label-sm text-light-on-surface shrink-0 whitespace-nowrap transition-colors">คัดลอก</button>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      attachPhotoInteractions();
+      observeScrollCards();
+      attach3DEffects();
+    }
+
+    function attachPhotoInteractions() {
+      // File drag & drop onto member photo frames
+      document.querySelectorAll('[data-member-drop]').forEach(zone => {
+        const memberId = Number(zone.dataset.memberDrop);
+        zone.addEventListener('dragover', (e) => {
+          if (!canEditCouncil()) return;
+          e.preventDefault();
+          zone.classList.add('ring-2', 'ring-light-primary');
+        });
+        zone.addEventListener('dragleave', () => {
+          zone.classList.remove('ring-2', 'ring-light-primary');
+        });
+        zone.addEventListener('drop', (e) => {
+          zone.classList.remove('ring-2', 'ring-light-primary');
+          if (!canEditCouncil()) return;
+          e.preventDefault();
+          const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+          if (file) handleMemberPhotoFile(memberId, file);
+        });
+      });
+
+      // Touch & pointer drag to reposition uploaded full-body photo
+      document.querySelectorAll('[data-photo-drag]').forEach(img => {
+        const memberId = Number(img.dataset.photoDrag);
+        let dragging = false;
+        let startX = 0, startY = 0, origPosX = 50, origPosY = 20;
+
+        img.addEventListener('pointerdown', (e) => {
+          if (!canEditCouncil()) return;
+          dragging = true;
+          startX = e.clientX;
+          startY = e.clientY;
+          const m = members.find(item => item.id === memberId);
+          origPosX = m && typeof m.posX === 'number' ? m.posX : 50;
+          origPosY = m && typeof m.posY === 'number' ? m.posY : 20;
+          img.setPointerCapture(e.pointerId);
+        });
+
+        img.addEventListener('pointermove', (e) => {
+          if (!dragging) return;
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          const nextX = Math.max(0, Math.min(100, Math.round(origPosX - dx * 0.25)));
+          const nextY = Math.max(0, Math.min(100, Math.round(origPosY - dy * 0.25)));
+          img.style.objectPosition = `${nextX}% ${nextY}%`;
+        });
+
+        const stopDrag = (e) => {
+          if (!dragging) return;
+          dragging = false;
+          const m = members.find(item => item.id === memberId);
+          if (m) {
+            const parts = img.style.objectPosition.split(' ');
+            m.posX = parseInt(parts[0], 10) || 50;
+            m.posY = parseInt(parts[1], 10) || 20;
+            saveMembers();
+          }
+        };
+        img.addEventListener('pointerup', stopDrag);
+        img.addEventListener('pointercancel', stopDrag);
+      });
+    }
+
+    // Add / Edit Member Modal
+    let pendingModalPhoto = '';
+    function openMemberModal(memberId = null) {
+      if (!canEditCouncil()) {
+        showToast('เฉพาะสภานักเรียนและ admin เท่านั้น');
+        openLoginModal();
+        return;
+      }
+      pendingModalPhoto = '';
+      const form = document.getElementById('member-form');
+      form.reset();
+      document.getElementById('mem-edit-id').value = memberId ? String(memberId) : '';
+      const preview = document.getElementById('modal-photo-preview');
+      const placeholder = document.getElementById('modal-photo-placeholder');
+
+      if (memberId) {
+        const m = members.find(item => item.id === memberId);
+        if (!m) return;
+        document.getElementById('member-modal-title').textContent = 'แก้ไขข้อมูลกรรมการสภา';
+        document.getElementById('mem-name').value = m.name;
+        document.getElementById('mem-dept').value = m.dept;
+        document.getElementById('mem-role').value = m.role;
+        document.getElementById('mem-duty').value = m.duty;
+        document.getElementById('mem-bio').value = m.bio || '';
+        document.getElementById('mem-phone').value = m.phone || '';
+        document.getElementById('mem-line').value = m.line || '';
+        document.getElementById('mem-ig').value = m.ig || '';
+        document.getElementById('mem-fb').value = m.fb || '';
+        document.getElementById('mem-tiktok').value = m.tiktok || '';
+        document.getElementById('mem-other').value = m.otherContact || '';
+        if (m.photo) {
+          preview.src = m.photo;
+          preview.classList.remove('hidden');
+          placeholder.classList.add('hidden');
+        } else {
+          preview.classList.add('hidden');
+          placeholder.classList.remove('hidden');
+        }
+      } else {
+        document.getElementById('member-modal-title').textContent = 'เพิ่มรายชื่อกรรมการสภา';
+        if (activeDept) document.getElementById('mem-dept').value = activeDept;
+        preview.classList.add('hidden');
+        placeholder.classList.remove('hidden');
+      }
+      document.getElementById('member-modal').showModal();
+    }
+
+    function deleteMember(id) {
+      if (currentRole !== 'admin') return;
+      const idx = members.findIndex(m => m.id === id);
+      if (idx !== -1) {
+        members.splice(idx, 1);
+        saveMembers();
+        renderDepartmentGroups();
+        renderDepartmentMembers();
+        showToast('ลบรายชื่อเรียบร้อย');
+      }
+    }
+
+    const modalDropzone = document.getElementById('modal-photo-dropzone');
+    const modalPhotoInput = document.getElementById('mem-photo-input');
+    modalDropzone.addEventListener('click', () => modalPhotoInput.click());
+    modalDropzone.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      modalDropzone.classList.add('border-light-primary', 'bg-light-primary-container/20');
+    });
+    modalDropzone.addEventListener('dragleave', () => {
+      modalDropzone.classList.remove('border-light-primary', 'bg-light-primary-container/20');
+    });
+    modalDropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      modalDropzone.classList.remove('border-light-primary', 'bg-light-primary-container/20');
+      const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      if (file) loadModalPhoto(file);
+    });
+    modalPhotoInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (file) loadModalPhoto(file);
+    });
+
+    function loadModalPhoto(file) {
+      if (!file.type.startsWith('image/')) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        pendingModalPhoto = ev.target.result;
+        const preview = document.getElementById('modal-photo-preview');
+        preview.src = pendingModalPhoto;
+        preview.classList.remove('hidden');
+        document.getElementById('modal-photo-placeholder').classList.add('hidden');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    document.getElementById('member-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const editId = Number(document.getElementById('mem-edit-id').value);
+      const deptVal = document.getElementById('mem-dept').value;
+      const payload = {
+        name: document.getElementById('mem-name').value.trim(),
+        dept: deptVal,
+        role: document.getElementById('mem-role').value.trim(),
+        duty: document.getElementById('mem-duty').value.trim(),
+        bio: document.getElementById('mem-bio').value.trim(),
+        phone: document.getElementById('mem-phone').value.trim(),
+        line: document.getElementById('mem-line').value.trim(),
+        ig: document.getElementById('mem-ig').value.trim(),
+        fb: document.getElementById('mem-fb').value.trim(),
+        tiktok: document.getElementById('mem-tiktok').value.trim(),
+        otherContact: document.getElementById('mem-other').value.trim()
+      };
+
+      if (editId) {
+        const m = members.find(item => item.id === editId);
+        if (m) {
+          Object.assign(m, payload);
+          if (pendingModalPhoto) m.photo = pendingModalPhoto;
+        }
+        showToast('อัปเดตข้อมูลเรียบร้อย');
+      } else {
+        members.push({
+          id: Date.now(),
+          ...payload,
+          photo: pendingModalPhoto || '',
+          posX: 50,
+          posY: 20
+        });
+        showToast('เพิ่มรายชื่อกรรมการสภาเรียบร้อย');
+      }
+
+      saveMembers();
+      document.getElementById('member-modal').close();
+      if (activeDept) {
+        activeDept = deptVal;
+        openDepartment(deptVal);
+      } else {
+        renderDepartmentGroups();
+      }
+    });
+
+    document.getElementById('back-to-groups-btn').addEventListener('click', backToGroups);
+    document.getElementById('add-member-btn').addEventListener('click', () => openMemberModal(null));
+    document.getElementById('add-in-dept-btn').addEventListener('click', () => openMemberModal(null));
+
+    // Auth & Role UI
+    function updateAdminUI() {
+      const badge = document.getElementById('role-badge');
+      const badgeText = document.getElementById('role-badge-text');
+      const toggleText = document.getElementById('admin-toggle-text');
+      const lockIcon = document.getElementById('admin-lock-icon');
+      const addMemIcon = document.getElementById('add-member-icon');
+      const addMemLabel = document.getElementById('add-member-label');
+      const addDeptIcon = document.getElementById('add-in-dept-icon');
+      const nicknameBtn = document.getElementById('guest-nickname-btn');
+
+      if (currentRole === 'admin') {
+        badgeText.textContent = 'admin NEW GEN TNW (แก้ไขได้ทั้งหมด)';
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shrink-0 whitespace-nowrap';
+        nicknameBtn.classList.add('hidden');
+      } else if (currentRole === 'president') {
+        badgeText.textContent = 'CEO (แก้ไข + ใส่ QR ได้)';
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shrink-0 whitespace-nowrap';
+        nicknameBtn.classList.add('hidden');
+      } else if (currentRole === 'council') {
+        badgeText.textContent = 'NEW GEN MEMBER';
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shrink-0 whitespace-nowrap';
+        nicknameBtn.classList.add('hidden');
+      } else {
+        badgeText.textContent = guestNickname ? `ผู้เยี่ยมชม: ${guestNickname}` : 'ผู้เยี่ยมชม';
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0 whitespace-nowrap';
+        nicknameBtn.classList.remove('hidden');
+      }
+
+      if (canEditCouncil()) {
+        toggleText.textContent = 'ออกจากระบบ';
+        lockIcon.textContent = 'lock_open';
+        addMemIcon.textContent = 'person_add';
+        addMemLabel.textContent = 'เพิ่มรายชื่อสภา';
+        addDeptIcon.textContent = 'person_add';
+      } else {
+        toggleText.textContent = 'เข้าสู่ระบบ';
+        lockIcon.textContent = 'lock';
+        addMemIcon.textContent = 'lock';
+        addMemLabel.textContent = 'เพิ่มรายชื่อ (เฉพาะสภา)';
+        addDeptIcon.textContent = 'lock';
+      }
+
+      renderDepartmentGroups();
+      if (activeDept) renderDepartmentMembers();
+    }
+
+    function openLoginModal() {
+      const modal = document.getElementById('admin-login-modal');
+      document.getElementById('admin-login-error').classList.add('hidden');
+      const pinInput = document.getElementById('admin-pin-input');
+      pinInput.value = '';
+      pinInput.type = 'password';
+      document.getElementById('toggle-pin-icon').textContent = 'visibility';
+      modal.showModal();
+      setTimeout(() => pinInput.focus(), 50);
+    }
+
+    document.getElementById('toggle-pin-visibility').addEventListener('click', () => {
+      const pinInput = document.getElementById('admin-pin-input');
+      const icon = document.getElementById('toggle-pin-icon');
+      const isPw = pinInput.type === 'password';
+      pinInput.type = isPw ? 'text' : 'password';
+      icon.textContent = isPw ? 'visibility_off' : 'visibility';
+    });
+
+    document.getElementById('admin-toggle-btn').addEventListener('click', () => {
+      if (canEditCouncil()) {
+        currentRole = 'guest';
+        updateAdminUI();
+        showToast('ออกจากระบบแล้ว กลับสู่โหมดผู้เยี่ยมชม');
+      } else {
+        openLoginModal();
+      }
+    });
+
+    document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const pw = document.getElementById('admin-pin-input').value.trim().toLowerCase();
+      const modal = document.getElementById('admin-login-modal');
+      if (pw === 'admin28276') {
+        currentRole = 'admin';
+        updateAdminUI();
+        modal.close();
+        showToast('ยินดีต้อนรับ admin NEW GEN TNW (แก้ไขได้ทั้งหมด)');
+      } else if (pw === 'ceoofstudent') {
+        currentRole = 'president';
+        updateAdminUI();
+        modal.close();
+        showToast('ยินดีต้อนรับ CEO (ประธานสภา) เรียบร้อย');
+      } else if (pw === 'membernewgen') {
+        currentRole = 'council';
+        updateAdminUI();
+        modal.close();
+        showToast('ยินดีต้อนรับ NEW GEN MEMBER (คณะกรรมการ) เรียบร้อย');
+      } else {
+        document.getElementById('admin-login-error').classList.remove('hidden');
+      }
+    });
+
+    // Guest Nickname
+    document.getElementById('guest-nickname-btn').addEventListener('click', () => {
+      const input = document.getElementById('guest-nickname-input');
+      input.value = guestNickname;
+      document.getElementById('nickname-modal').showModal();
+      setTimeout(() => input.focus(), 50);
+    });
+    document.getElementById('nickname-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      guestNickname = document.getElementById('guest-nickname-input').value.trim();
+      try {
+        if (guestNickname) localStorage.setItem('tnw_guest_nickname', guestNickname);
+        else localStorage.removeItem('tnw_guest_nickname');
+      } catch (err) {}
+      document.getElementById('guest-nickname-label').textContent = guestNickname || 'ตั้งชื่อเล่น';
+      document.getElementById('nickname-modal').close();
+      updateAdminUI();
+      showToast(guestNickname ? `ตั้งชื่อเล่นเป็น "${guestNickname}" แล้ว` : 'ตั้งค่าเป็นไม่ระบุตัวตนแล้ว');
+    });
+    document.getElementById('clear-nickname-btn').addEventListener('click', () => {
+      guestNickname = '';
+      try { localStorage.removeItem('tnw_guest_nickname'); } catch (err) {}
+      document.getElementById('guest-nickname-label').textContent = 'ตั้งชื่อเล่น';
+      document.getElementById('nickname-modal').close();
+      updateAdminUI();
+      showToast('ล้างชื่อเล่นแล้ว');
+    });
+
+    // Scroll Reveal Animation Observer
+    let scrollCardObserver = null;
+    function observeScrollCards() {
+      const cards = document.querySelectorAll('.scroll-card');
+      if (!('IntersectionObserver' in window)) {
+        cards.forEach(c => c.classList.add('is-visible'));
+        return;
+      }
+      if (!scrollCardObserver) {
+        scrollCardObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              scrollCardObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+      }
+      cards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          card.classList.add('is-visible');
+        } else {
+          scrollCardObserver.observe(card);
+        }
+      });
+    }
+
+    // Subtle 3D Tilt & Specular Light Tracking (desktop/fine-pointer)
+    function attach3DEffects() {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const canHover = window.matchMedia && window.matchMedia('(hover: hover)').matches;
+      document.querySelectorAll('.card-3d').forEach(card => {
+        if (card.dataset.tiltBound) return;
+        card.dataset.tiltBound = '1';
+        if (!canHover) return;
+
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          const px = (e.clientX - rect.left) / rect.width;
+          const py = (e.clientY - rect.top) / rect.height;
+          const rx = ((0.5 - py) * 5.5).toFixed(2);
+          const ry = ((px - 0.5) * 6.5).toFixed(2);
+          card.classList.add('card-3d-active');
+          card.style.setProperty('--rx', `${rx}deg`);
+          card.style.setProperty('--ry', `${ry}deg`);
+          card.style.setProperty('--ty', '-4px');
+          card.style.setProperty('--sc', '1.008');
+          card.style.setProperty('--mx', `${(px * 100).toFixed(1)}%`);
+          card.style.setProperty('--my', `${(py * 100).toFixed(1)}%`);
+          card.style.setProperty('--glare-op', '1');
+        });
+
+        card.addEventListener('pointerleave', () => {
+          card.style.setProperty('--rx', '0deg');
+          card.style.setProperty('--ry', '0deg');
+          card.style.setProperty('--ty', '0px');
+          card.style.setProperty('--sc', '1');
+          card.style.setProperty('--glare-op', '0');
+        });
+      });
+    }
+
+    // Theme Switcher
+    const themeBtn = document.getElementById('theme-menu-btn');
+    const themePopover = document.getElementById('theme-menu-popover');
+    const bgThemes = {
+      white: { label: 'สีขาว', body: 'bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container' },
+      grey: { label: 'สีเทา', body: 'bg-light-secondary-container text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container' },
+      yellow: { label: 'สีเหลือง', body: 'bg-light-primary-container/35 text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container' },
+      'yellow-grey': { label: 'สีเหลืองเทา', body: 'bg-gradient-to-br from-light-primary-container/45 via-light-surface to-light-secondary-container text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container' },
+      'dark-yellow-grey': { label: 'เหลืองเทาเข้ม', body: 'bg-gradient-to-br from-dark-surface-container-high via-dark-surface to-dark-primary-container/35 text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container' },
+      black: { label: 'สีดำ', body: 'bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container' }
+    };
+    const themeChannel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('tnw_theme_sync') : null;
+
+    function applyTheme(key, notify = true, sync = true) {
+      const t = bgThemes[key];
+      if (!t) return;
+      const isBlack = key === 'black' || key === 'dark-yellow-grey';
+      document.body.className = t.body;
+      const titleEl = document.getElementById('page-title');
+      const descEl = document.getElementById('page-desc');
+      if (isBlack) {
+        titleEl.classList.replace('text-light-on-surface', 'text-dark-on-surface');
+        descEl.classList.replace('text-light-on-surface-variant', 'text-dark-on-surface-variant');
+      } else {
+        titleEl.classList.replace('text-dark-on-surface', 'text-light-on-surface');
+        descEl.classList.replace('text-dark-on-surface-variant', 'text-light-on-surface-variant');
+      }
+      document.getElementById('theme-current-label').textContent = t.label;
+      themePopover.classList.add('hidden');
+      themePopover.classList.remove('flex');
+      themeBtn.setAttribute('aria-expanded', 'false');
+      if (sync) {
+        try { localStorage.setItem('tnw_theme_v1', key); } catch (e) {}
+        try { if (themeChannel) themeChannel.postMessage({ theme: key }); } catch (e) {}
+      }
+      if (notify) showToast(`เปลี่ยนธีมพื้นหลังเป็น ${t.label} แล้ว`);
+    }
+    if (themeChannel) {
+      themeChannel.addEventListener('message', (e) => {
+        if (e.data && e.data.theme && bgThemes[e.data.theme]) {
+          applyTheme(e.data.theme, false, false);
+        }
+      });
+    }
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'tnw_theme_v1' && e.newValue && bgThemes[e.newValue]) {
+        applyTheme(e.newValue, false, false);
+      }
+    });
+
+    themeBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isHidden = themePopover.classList.contains('hidden');
+      themePopover.classList.toggle('hidden', !isHidden);
+      themePopover.classList.toggle('flex', isHidden);
+      themeBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+    document.addEventListener('click', (e) => {
+      if (!themePopover.contains(e.target) && !themeBtn.contains(e.target)) {
+        themePopover.classList.add('hidden');
+        themePopover.classList.remove('flex');
+        themeBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.querySelectorAll('.theme-option').forEach(btn => {
+      btn.addEventListener('click', () => applyTheme(btn.dataset.theme, true, true));
+    });
+
+    // Check URL query param ?dept=... if opened from Home
+    const urlParams = new URLSearchParams(window.location.search);
+    const initialDept = urlParams.get('dept');
+
+    // Initialize
+    document.getElementById('guest-nickname-label').textContent = guestNickname || 'ตั้งชื่อเล่น';
+    let savedTheme = 'yellow-grey';
+    try { savedTheme = localStorage.getItem('tnw_theme_v1') || 'yellow-grey'; } catch (e) {}
+    applyTheme(bgThemes[savedTheme] ? savedTheme : 'yellow-grey', false, false);
+    updateAdminUI();
+    if (initialDept && departments.some(d => d.id === initialDept)) {
+      openDepartment(initialDept);
+    }
+  </script>
+
+
+</body></html>

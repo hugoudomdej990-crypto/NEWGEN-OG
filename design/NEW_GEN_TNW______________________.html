@@ -1,0 +1,2299 @@
+<!DOCTYPE html><html lang="th" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NEW GEN TNW — เว็บไซต์สภานักเรียน</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1dd3e3ff8b9d1b94===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-yellow': '#F5C518',
+        'brand-slate': '#5C6D7B',
+        'light-primary': '#745B00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F5C518',
+        'light-on-primary-container': '#3D2F00',
+        'light-secondary': '#50606E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D0E2F2',
+        'light-on-secondary-container': '#22323F',
+        'light-tertiary': '#7E5700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FBC15E',
+        'light-on-tertiary-container': '#432C00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#111C2C',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#CFDAF1',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#E7EEFF',
+        'light-surface-container-high': '#DEE8FF',
+        'light-surface-container-highest': '#D8E3FA',
+        'light-on-surface': '#111C2C',
+        'light-surface-variant': '#EEE1C7',
+        'light-on-surface-variant': '#4E4633',
+        'light-outline': '#807660',
+        'light-outline-variant': '#D1C5AC',
+        'light-inverse-surface': '#263142',
+        'light-inverse-on-surface': '#EBF1FF',
+        'light-inverse-primary': '#F0C110',
+        'dark-primary': '#FFE5A0',
+        'dark-on-primary': '#3D2F00',
+        'dark-primary-container': '#F5C518',
+        'dark-on-primary-container': '#3D2F00',
+        'dark-secondary': '#B7C9D9',
+        'dark-on-secondary': '#22323F',
+        'dark-secondary-container': '#384956',
+        'dark-on-secondary-container': '#D0E2F2',
+        'dark-tertiary': '#FFE3BB',
+        'dark-on-tertiary': '#432C00',
+        'dark-tertiary-container': '#FBC15E',
+        'dark-on-tertiary-container': '#432C00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#081424',
+        'dark-on-background': '#D8E3FA',
+        'dark-surface': '#081424',
+        'dark-surface-dim': '#081424',
+        'dark-surface-bright': '#2F3A4C',
+        'dark-surface-container-lowest': '#040E1E',
+        'dark-surface-container-low': '#111C2C',
+        'dark-surface-container': '#152031',
+        'dark-surface-container-high': '#1F2A3C',
+        'dark-surface-container-highest': '#2A3547',
+        'dark-on-surface': '#D8E3FA',
+        'dark-surface-variant': '#4E4633',
+        'dark-on-surface-variant': '#D1C5AC',
+        'dark-outline': '#9A9078',
+        'dark-outline-variant': '#4E4633',
+        'dark-inverse-surface': '#D8E3FA',
+        'dark-inverse-on-surface': '#263142',
+        'dark-inverse-primary': '#745B00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Anuphan"', 'sans-serif'],
+        'headline': ['"Anuphan"', 'sans-serif'],
+        'title': ['"Anuphan"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Anuphan"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    html, body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+    button, a, select, input, textarea {
+      touch-action: manipulation;
+    }
+    @media (max-width: 767px) {
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes textReveal {
+      from { opacity: 0; transform: translateY(12px); letter-spacing: 0.02em; }
+      to { opacity: 1; transform: translateY(0); letter-spacing: normal; }
+    }
+    .animate-enter {
+      animation: fadeSlideUp 0.55s cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .font-animate {
+      animation: textReveal 0.65s cubic-bezier(0.2, 0, 0, 1) both;
+    }
+    .scroll-card {
+      opacity: 0;
+      transform: translateY(22px) scale(0.99);
+      transition: opacity 0.55s cubic-bezier(0.2, 0, 0, 1), transform 0.55s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .scroll-card.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    .animate-delay-1 { animation-delay: 80ms; }
+    .animate-delay-2 { animation-delay: 160ms; }
+    .animate-delay-3 { animation-delay: 240ms; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-enter, .font-animate { animation: none; }
+      .scroll-card { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Sticky Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand -->
+        <button type="button" onclick="navigateSection(&#39;top&#39;)" class="flex items-center gap-gutter-sm group text-left">
+          <div class="w-10 h-10 rounded-md overflow-hidden border border-light-outline-variant bg-light-primary-container flex-shrink-0 transition-transform duration-state-change group-hover:scale-105">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdaK7SS0c8Lim5oqgu1K6a3O-e6nt_b1pMoYFZIlLjNjxcLteYBZ1jz2Y8_yMbG0l31c2hEZfXckTjGbEChxWmSSXgRjey1YDatHCwhwMW5qQzp0in12nHpk8xAYj_epUQq1FyKCqbxF87zbA5B4AV2S6GWHX9zXPRZ4QQTxcOgUBc-_xQqo7Mt8G-l9ztn2rSuwAMmWSZSYfapim1wXhnE9d9CSS71ci7tPx-JQXvPNrhyt5p2FIvbjA" alt="โลโก้ NEW GEN TNW" class="w-full h-full object-cover" data-stitch-original-src="f0d9b09909269272===../../uploads/tnw-afb676.jpg">
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tracking-tight">NEW GEN TNW</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary">สภานักเรียนยุคใหม่</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="เมนูหลัก" class="hidden lg:flex items-center gap-gutter-md">
+          <button type="button" onclick="navigateSection(&#39;top&#39;)" class="nav-shortcut-btn font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">หน้าแรก</button>
+          <button type="button" onclick="navigateSection(&#39;calendar&#39;)" class="nav-shortcut-btn font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">ปฏิทินกิจกรรม</button>
+          <a href="../council/CouncilDirectory.html" class="nav-shortcut-btn font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">ทำเนียบสภานักเรียน</a>
+          <button type="button" onclick="navigateSection(&#39;consultation&#39;)" class="nav-shortcut-btn font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">กล่องคำปรึกษาส่วนตัว</button>
+          <button type="button" onclick="navigateSection(&#39;merch&#39;)" class="nav-shortcut-btn font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">กระเป๋าผ้า TNW</button>
+        </nav>
+
+        <!-- Role Status, Guest Nickname, Theme Switcher & Admin Mode Toggle -->
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm relative shrink-0">
+          <span id="role-badge" data-component-id="badge-secondary" data-component-type="badge" data-component-variant="status" role="status" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0 whitespace-nowrap">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">visibility</span>
+            <span data-design-text-token="label-sm" id="role-badge-text">ผู้เยี่ยมชม</span>
+          </span>
+
+          <button id="guest-nickname-btn" type="button" aria-label="ตั้งชื่อเล่นผู้เยี่ยมชม" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high active:scale-95 transition-transform duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">face</span>
+            <span data-design-text-token="label-lg" id="guest-nickname-label" class="hidden md:inline">ตั้งชื่อเล่น</span>
+          </button>
+
+          <!-- Theme Switcher Button -->
+          <div class="relative">
+            <button id="theme-menu-btn" type="button" aria-expanded="false" aria-controls="theme-menu-popover" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high active:scale-95 transition-transform duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">palette</span>
+              <span data-design-text-token="label-lg" id="theme-current-label" class="hidden sm:inline">สีเหลืองเทา</span>
+            </button>
+
+            <div id="theme-menu-popover" class="hidden absolute right-0 mt-gutter-sm w-52 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm shadow-xl z-50 flex-col gap-gutter-xs">
+              <p class="px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface-variant">เลือกสีธีมพื้นหลัง</p>
+              <button type="button" data-theme="white" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-light-surface-container-lowest border border-light-outline shrink-0"></span>
+                <span>สีขาว</span>
+              </button>
+              <button type="button" data-theme="grey" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-light-secondary border border-light-outline shrink-0"></span>
+                <span>สีเทา</span>
+              </button>
+              <button type="button" data-theme="yellow" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-light-primary-container border border-light-outline shrink-0"></span>
+                <span>สีเหลือง</span>
+              </button>
+              <button type="button" data-theme="yellow-grey" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-gradient-to-br from-light-primary-container to-light-secondary border border-light-outline shrink-0"></span>
+                <span>สีเหลืองเทา</span>
+              </button>
+              <button type="button" data-theme="dark-yellow-grey" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-gradient-to-br from-dark-primary to-dark-surface-container-high border border-light-outline shrink-0"></span>
+                <span>เหลืองเทาเข้ม</span>
+              </button>
+              <button type="button" data-theme="black" class="theme-option flex items-center gap-gutter-sm w-full px-gutter-sm py-gutter-xs rounded-md hover:bg-light-surface-container-low text-left font-label text-label-lg text-light-on-surface">
+                <span class="w-4 h-4 rounded-full bg-dark-surface border border-light-outline shrink-0"></span>
+                <span>สีดำ</span>
+              </button>
+            </div>
+          </div>
+
+          <button id="admin-site-edit-btn" type="button" class="hidden inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:brightness-95 active:scale-95 transition-transform duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-lg">แก้ไขหน้าเว็บ</span>
+          </button>
+
+          <button id="admin-toggle-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg hover:opacity-90 active:scale-95 transition-transform duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true" id="admin-lock-icon">lock</span>
+            <span data-design-text-token="label-lg" id="admin-toggle-text">เข้าสู่ระบบ</span>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile & Tablet Quick Navigation (iOS / Android) -->
+      <nav aria-label="เมนูทางลัดมือถือ" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low/90 px-gutter-md py-gutter-xs flex items-center gap-gutter-xs overflow-x-auto no-scrollbar">
+        <button type="button" onclick="navigateSection(&#39;top&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">หน้าแรก</button>
+        <button type="button" onclick="navigateSection(&#39;calendar&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">ปฏิทินกิจกรรม</button>
+        <a href="../council/CouncilDirectory.html" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">ทำเนียบสภา</a>
+        <button type="button" onclick="navigateSection(&#39;consultation&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">กล่องคำปรึกษา</button>
+        <button type="button" onclick="navigateSection(&#39;merch&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface whitespace-nowrap shrink-0">กระเป๋าผ้า TNW</button>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Focused-section quick reset bar (shown only when auto-height canvas isolates a section) -->
+      <div id="section-focus-bar" class="hidden max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-gutter-md flex items-center justify-between gap-gutter-sm">
+        <span id="section-focus-label" class="font-label text-label-sm text-light-on-surface-variant">กำลังแสดงหมวดหมู่ที่เลือก</span>
+        <button type="button" onclick="navigateSection(&#39;top&#39;)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm hover:brightness-95 active:scale-95 transition-transform">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">apps</span>
+          <span>แสดงทุกส่วน</span>
+        </button>
+      </div>
+      <!-- Hero Section -->
+      <section id="hero-section" class="relative overflow-hidden bg-light-surface-container-lowest border-b border-light-outline-variant transition-colors duration-surface-enter">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg animate-enter">
+            <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">campaign</span>
+              <span id="hero-eyebrow" data-design-text-token="label-sm" class="font-label text-label-sm">พอร์ทัลกลางสภานักเรียน ประจำปีการศึกษา 2569</span>
+            </div>
+
+            <h1 id="hero-title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance font-animate">
+              NEW GEN TNW พลังสร้างสรรค์ของนักเรียนทุกคน
+            </h1>
+
+            <p id="hero-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              ติดตามตารางกิจกรรมโรงเรียน เช็กรายชื่อและช่องทางติดต่อกรรมการสภานักเรียน ส่งเรื่องปรึกษาแบบส่วนตัว หรือสั่งจองกระเป๋าผ้า TNW รุ่นพิเศษได้ครบจบในที่เดียว
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <button type="button" onclick="navigateSection(&#39;calendar&#39;)" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg shadow-md hover:brightness-95 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="label-lg">เช็กปฏิทินกิจกรรม</span>
+              </button>
+
+              <button type="button" onclick="navigateSection(&#39;consultation&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg shadow-sm hover:brightness-95 active:scale-95 transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">forum</span>
+                <span data-design-text-token="label-lg">กล่องคำปรึกษาส่วนตัว</span>
+              </button>
+            </div>
+
+            <!-- Quick Stats -->
+            <div id="hero-stats" class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant max-w-lg">
+              <div>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums" id="stat-events">6</p>
+                <p id="stat-events-label" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">กิจกรรมเดือนนี้</p>
+              </div>
+              <div>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary tabular-nums" id="stat-members">6</p>
+                <p id="stat-members-label" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">กรรมการสภาพร้อมดูแล</p>
+              </div>
+              <div>
+                <p id="stat-secret" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-tertiary tabular-nums">100%</p>
+                <p id="stat-secret-label" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">เก็บความลับคำปรึกษา</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Artwork Card -->
+          <div class="lg:col-span-5 animate-enter animate-delay-1">
+            <div class="relative rounded-xl overflow-hidden border border-light-outline-variant bg-light-secondary p-gutter-md shadow-xl ring-1 ring-light-outline-variant/60">
+              <div class="aspect-square rounded-lg overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdaK7SS0c8Lim5oqgu1K6a3O-e6nt_b1pMoYFZIlLjNjxcLteYBZ1jz2Y8_yMbG0l31c2hEZfXckTjGbEChxWmSSXgRjey1YDatHCwhwMW5qQzp0in12nHpk8xAYj_epUQq1FyKCqbxF87zbA5B4AV2S6GWHX9zXPRZ4QQTxcOgUBc-_xQqo7Mt8G-l9ztn2rSuwAMmWSZSYfapim1wXhnE9d9CSS71ci7tPx-JQXvPNrhyt5p2FIvbjA" alt="โปสเตอร์ NEW GEN TNW สีเหลืองเทา" class="w-full h-full object-cover" data-stitch-original-src="f0d9b09909269272===../../uploads/tnw-afb676.jpg">
+              </div>
+              <div class="mt-gutter-md flex items-center justify-between gap-gutter-sm text-light-on-secondary">
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md">NEW GEN TNW 2569</p>
+                  <p data-design-text-token="label-sm" class="font-body text-label-sm opacity-90">พร้อมรับฟังทุกเสียงของชาว TNW</p>
+                </div>
+                <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm shadow-xs">OPEN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Activity Calendar -->
+      <section id="calendar" class="py-section max-w-7xl mx-auto px-gutter-md md:px-page-margin animate-enter animate-delay-2">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 id="calendar-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mb-gutter-xs font-animate">ปฏิทินกิจกรรมและวันนัดหมาย</h2>
+            <p id="calendar-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              คลิกวันที่เพื่อดูเวลากิจกรรมและนัดหมาย • ผู้เยี่ยมชมสามารถดูตารางเวลาได้ตลอด 24 ชม. (เฉพาะสภานักเรียนเท่านั้นที่เพิ่มกิจกรรม/นัดหมายได้)
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button id="add-event-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg shadow-sm hover:brightness-95 active:scale-95 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true" id="add-event-icon">lock</span>
+              <span data-design-text-token="label-lg" id="add-event-label">เพิ่มกิจกรรม (เฉพาะสภา)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Calendar Grid Card -->
+          <div class="lg:col-span-8 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-md ring-1 ring-light-outline-variant/60 scroll-card">
+            <div class="flex items-center justify-between gap-gutter-md mb-gutter-lg">
+              <h3 id="calendar-month-label" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ธันวาคม 2569</h3>
+              <div class="flex items-center gap-gutter-xs">
+                <button id="prev-month-btn" type="button" aria-label="เดือนก่อนหน้า" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high inline-flex items-center justify-center transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+                </button>
+                <button id="next-month-btn" type="button" aria-label="เดือนถัดไป" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high inline-flex items-center justify-center transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Weekday Headers -->
+            <div class="grid grid-cols-7 gap-gutter-xs text-center mb-gutter-sm">
+              <span class="font-label text-label-sm text-light-error py-gutter-xs">อา.</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs">จ.</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs">อ.</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs">พ.</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs">พฤ.</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant py-gutter-xs">ศ.</span>
+              <span class="font-label text-label-sm text-light-secondary py-gutter-xs">ส.</span>
+            </div>
+
+            <!-- Days Grid -->
+            <div id="calendar-days-grid" class="grid grid-cols-7 gap-gutter-xs"></div>
+          </div>
+
+          <!-- Selected Date Events Panel -->
+          <aside class="lg:col-span-4 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+              <div>
+                <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary">รายละเอียดกิจกรรม</p>
+                <h3 id="selected-date-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">10 ธันวาคม 2569</h3>
+              </div>
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">event_note</span>
+            </div>
+
+            <div id="selected-date-events" class="flex flex-col gap-gutter-md"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Section 2: Council Directory (4 Department Groups linking to dedicated page) -->
+      <section id="council" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <h2 id="council-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mb-gutter-xs font-animate">ทำเนียบสภานักเรียน TNW</h2>
+              <p id="council-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                แบ่งเป็น 4 ฝ่ายหลัก — กดเลือกฝ่ายเพื่อเข้าสู่หน้าทำเนียบสภานักเรียนและดูรูปเต็มตัวของสมาชิกแต่ละคน
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="../council/CouncilDirectory.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg shadow-sm hover:brightness-95 active:scale-95 transition-transform">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                <span>เปิดหน้าทำเนียบสภา</span>
+              </a>
+              <button id="add-member-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:opacity-90 active:scale-95 transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true" id="add-member-icon">lock</span>
+                <span data-design-text-token="label-lg" id="add-member-label">เพิ่มรายชื่อสภา (เฉพาะสภา)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4 Department Group Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md mb-gutter-lg">
+            <a href="../council/CouncilDirectory.html?dept=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%84%E0%B8%9B" class="scroll-card group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-md ring-1 ring-light-outline-variant/60 hover:border-light-primary hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between gap-gutter-md">
+              <div class="w-12 h-12 rounded-lg bg-light-primary-container text-light-on-primary-container shadow-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary font-animate">ฝ่ายบริหารงานทั่วไป</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant mt-gutter-xs">ภาพรวมสภา การประชุม และประชาสัมพันธ์</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary">ดูสมาชิกในฝ่าย <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span></span>
+            </a>
+
+            <a href="../council/CouncilDirectory.html?dept=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99" class="scroll-card group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-md ring-1 ring-light-outline-variant/60 hover:border-light-primary hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between gap-gutter-md">
+              <div class="w-12 h-12 rounded-lg bg-light-primary-container text-light-on-primary-container shadow-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">celebration</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary font-animate">ฝ่ายกิจการนักเรียน</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant mt-gutter-xs">กิจกรรมโรงเรียน กีฬาสี และสวัสดิการ</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary">ดูสมาชิกในฝ่าย <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span></span>
+            </a>
+
+            <a href="../council/CouncilDirectory.html?dept=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3" class="scroll-card group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-md ring-1 ring-light-outline-variant/60 hover:border-light-primary hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between gap-gutter-md">
+              <div class="w-12 h-12 rounded-lg bg-light-primary-container text-light-on-primary-container shadow-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary font-animate">ฝ่ายวิชาการ</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant mt-gutter-xs">ติวหนังสือ สัปดาห์วิชาการ และแนะแนว</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary">ดูสมาชิกในฝ่าย <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span></span>
+            </a>
+
+            <a href="../council/CouncilDirectory.html?dept=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93" class="scroll-card group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-md ring-1 ring-light-outline-variant/60 hover:border-light-primary hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between gap-gutter-md">
+              <div class="w-12 h-12 rounded-lg bg-light-primary-container text-light-on-primary-container shadow-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">payments</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary font-animate">ฝ่ายงบประมาณ</h3>
+                <p class="font-body text-label-sm text-light-on-surface-variant mt-gutter-xs">งบประมาณโครงการ บัญชี และความโปร่งใส</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary">ดูสมาชิกในฝ่าย <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span></span>
+            </a>
+          </div>
+
+          <!-- Hidden legacy hooks kept for backward JS compatibility -->
+          <div id="council-filters" class="hidden"></div>
+          <div id="council-grid" class="hidden"></div>
+
+          <!-- Council Official LINE QR Code Box -->
+          <div class="scroll-card mt-gutter-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-md ring-1 ring-light-outline-variant/60 flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+            <div class="flex items-center gap-gutter-lg">
+              <div id="council-qr-preview" class="w-28 h-28 rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col items-center justify-center overflow-hidden shrink-0">
+                <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">qr_code_2</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant mt-gutter-xs">รอ QR Code</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">LINE OFFICIAL สภานักเรียน</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">สแกน QR Code เพิ่มเพื่อน LINE สภานักเรียน TNW</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">อัปเดตข่าวสารและติดต่อสภานักเรียนได้โดยตรง • เฉพาะ <span class="font-label text-light-on-surface">admin NEW GEN TNW</span> และ <span class="font-label text-light-on-surface">ประธานสภา</span> เท่านั้นที่ใส่/เปลี่ยน QR Code ได้</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <input id="council-qr-input" type="file" accept="image/*" class="hidden">
+              <button id="upload-council-qr-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:opacity-90 active:scale-95 transition-transform duration-state-change">
+                <span id="council-qr-lock-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+                <span id="council-qr-btn-label" data-design-text-token="label-lg">ใส่ QR Code ไลน์สภา</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Private Consultation Box & TNW Tote Bag Pre-order -->
+      <section id="consult-merch-section" class="py-section max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- กล่องคำปรึกษาส่วนตัว -->
+        <div id="consultation" class="scroll-card lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-md ring-1 ring-light-outline-variant/60">
+          <div class="flex items-start justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm mb-gutter-sm">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">shield_lock</span>
+                ส่งตรงถึงสภานักเรียนแบบส่วนตัว
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface font-animate">กล่องคำปรึกษาส่วนตัว</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs">
+                มีเรื่องไม่สบายใจ อยากเสนอไอเดีย หรือปรึกษาปัญหาในโรงเรียน ส่งข้อความส่วนตัวหาพี่ๆ สภาได้เลย
+              </p>
+            </div>
+            <button id="view-inbox-btn" type="button" class="hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">inbox</span>
+              <span>กล่องข้อความ (<span id="inbox-count">2</span>)</span>
+            </button>
+          </div>
+
+          <form id="consultation-form" class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ส่งถึงใคร</span>
+                <select id="consult-recipient" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+                  <option value="สภานักเรียนส่วนรวม">สภานักเรียนส่วนรวม (ทุกคน)</option>
+                  <option value="ภานุพงศ์ (ประธานสภา)">ภานุพงศ์ — ประธานสภานักเรียน</option>
+                  <option value="ณัฐณิชา (รองประธาน)">ณัฐณิชา — รองประธานฝ่ายกิจกรรม</option>
+                  <option value="กฤตภาส (สวัสดิการ)">กฤตภาส — ฝ่ายสวัสดิการและรับฟังปัญหา</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">หมวดหมู่เรื่อง</span>
+                <select id="consult-topic" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+                  <option value="ปรึกษาปัญหาส่วนตัว">ปรึกษาปัญหาส่วนตัว</option>
+                  <option value="เสนอแนะกิจกรรมโรงเรียน">เสนอแนะกิจกรรมโรงเรียน</option>
+                  <option value="เรื่องสวัสดิการ/สิ่งอำนวยความสะดวก">เรื่องสวัสดิการ / สิ่งอำนวยความสะดวก</option>
+                  <option value="อื่นๆ">เรื่องอื่นๆ</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ชื่อเล่น หรือช่องทางติดต่อกลับ (ไม่บังคับ)</span>
+              <input id="consult-sender" type="text" placeholder="เว้นว่างไว้ได้หากต้องการส่งแบบไม่ระบุตัวตน" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ข้อความของคุณ</span>
+              <textarea id="consult-message" rows="4" required placeholder="พิมพ์เรื่องที่ต้องการปรึกษาหรือบอกเล่าให้สภานักเรียนฟังได้เลย..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary-container"></textarea>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input id="consult-anon" type="checkbox" checked class="rounded border-light-outline text-light-primary focus:ring-light-primary-container">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ซ่อนตัวตนผู้ส่ง (Anonymous)</span>
+              </label>
+
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg shadow-sm hover:brightness-95 active:scale-95 transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg">ส่งข้อความส่วนตัว</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Success Confirmation Banner (Hidden by default) -->
+          <div id="consult-success" class="hidden mt-gutter-lg rounded-lg bg-light-secondary-container p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-on-secondary-container" aria-hidden="true">check_circle</span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-secondary-container">ส่งคำปรึกษาส่วนตัวเรียบร้อยแล้ว</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-secondary-container mt-gutter-xs">รหัสอ้างอิง: <span id="consult-ticket" class="font-mono">TNW-000</span> — สภานักเรียนได้รับข้อความของคุณแล้วและจะดูแลอย่างเป็นความลับ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ช่องทางติดต่อพรีออเดอร์กระเป๋าผ้า TNW -->
+        <div id="merch" class="scroll-card lg:col-span-5 rounded-xl bg-light-secondary text-light-on-secondary p-gutter-lg md:p-gutter-xl shadow-xl ring-1 ring-light-outline-variant/60 flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">LIMITED PRE-ORDER</span>
+            <div class="flex items-center gap-gutter-xs">
+              <span id="merch-price" class="font-mono text-mono-md opacity-90">199 THB</span>
+              <button id="edit-merch-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-inverse-surface/25 text-light-on-secondary font-label text-label-sm hover:bg-light-inverse-surface/40 active:scale-95 transition-transform">
+                <span id="edit-merch-icon" class="material-symbols-outlined text-label-lg" aria-hidden="true">lock</span>
+                <span id="edit-merch-label">แก้ไขรูป/ราคา</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-lg overflow-hidden bg-light-surface-container-lowest aspect-[4/3]">
+            <img id="merch-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCK1AEdQT0OQhPrkT99xRMgei8mi6JOs0c79DVc-fmriD_7zqMzuBwUpJjBNXYwQTL51KzgW_NKfnuvnmfmDk9vh7sx61ErYTVWvVtFeTa8w8i9yFYS5K5IlwXkEOYtMhnkIQN5JD8FS2MJgbSuyt--pUG43T6SVM-6lsX_oVeth7oOYbXhY447AxPZVtdQpF28obEmpPzAQU3-WaDxEo-VhlI2l9Zi9yWwNAlJCLNU4kOwJlfH" alt="กระเป๋าผ้า TNW รุ่นพิเศษ ลาย NEW GEN TNW" class="w-full h-full object-cover hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="39784cb26e2c1131===../../images/tnw_tote_bag.jpg">
+          </div>
+
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-secondary">พรีออเดอร์กระเป๋าผ้า TNW</h2>
+            <p id="merch-desc" data-design-text-token="body-md" class="font-body text-body-md opacity-90 mt-gutter-xs">
+              กระเป๋าผ้าแคนวาสหนา 14 oz จุหนังสือและ iPad ได้สบาย สกรีนลาย NEW GEN TNW สีเหลือง-เทาสุดเท่ รายได้สมทบทุนกิจกรรมนักเรียน
+            </p>
+          </div>
+
+          <div class="rounded-lg bg-light-inverse-surface p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-inverse-primary" aria-hidden="true">chat</span>
+                <div>
+                  <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-inverse-on-surface opacity-80">LINE Official สำหรับสั่งจอง</p>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-inverse-on-surface">@newgentnw.shop</p>
+                </div>
+              </div>
+              <button type="button" onclick="copyText(&#39;@newgentnw.shop&#39;, &#39;คัดลอก LINE OA สำหรับพรีออเดอร์แล้ว&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:brightness-95 active:scale-95 transition-transform">คัดลอก</button>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline/30">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-inverse-primary" aria-hidden="true">photo_camera</span>
+                <div>
+                  <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-inverse-on-surface opacity-80">Instagram Direct</p>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-inverse-on-surface">@newgen.tnw</p>
+                </div>
+              </div>
+              <button type="button" onclick="copyText(&#39;@newgen.tnw&#39;, &#39;คัดลอก Instagram @newgen.tnw แล้ว&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-high active:scale-95 transition-transform">คัดลอก</button>
+            </div>
+
+            <!-- Merch LINE QR Code Slot -->
+            <div class="pt-gutter-sm border-t border-light-outline/30 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <div id="merch-qr-preview" class="w-16 h-16 rounded-md bg-light-surface-container-lowest flex items-center justify-center overflow-hidden shrink-0">
+                  <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">qr_code_2</span>
+                </div>
+                <div>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-inverse-on-surface">QR Code ไลน์พรีออเดอร์</p>
+                  <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-inverse-on-surface opacity-80">สแกนสั่งจองกระเป๋าผ้า</p>
+                </div>
+              </div>
+              <input id="merch-qr-input" type="file" accept="image/*" class="hidden">
+              <button id="upload-merch-qr-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:brightness-95 active:scale-95 transition-transform shrink-0 whitespace-nowrap">
+                <span id="merch-qr-lock-icon" class="material-symbols-outlined text-label-lg" aria-hidden="true">lock</span>
+                <span id="merch-qr-btn-label">ใส่ QR</span>
+              </button>
+            </div>
+          </div>
+
+          <button id="open-preorder-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg shadow-sm hover:brightness-95 active:scale-95 transition-transform duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg">ลงชื่อจองกระเป๋าผ้า TNW</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-xl border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-3 h-3 rounded-full bg-light-primary-container"></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md">NEW GEN TNW — สภานักเรียนโรงเรียน</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md opacity-80">
+          ติดต่อห้องสภานักเรียน อาคาร 1 ชั้น 1 • เปิดให้บริการทุกวันจันทร์–ศุกร์
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal 1: Admin / Council Login -->
+  <dialog id="admin-login-modal" class="fixed top-20 inset-x-0 mx-auto m-0 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-2xl max-w-md w-[calc(100%-2rem)] backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เข้าสู่ระบบ</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">กรุณากรอกรหัสผ่านสำหรับผู้มีสิทธิ์ใช้งาน</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;admin-login-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="admin-login-form" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">รหัสผ่าน</span>
+        <div class="relative flex items-center">
+          <input id="admin-pin-input" type="password" autocomplete="off" placeholder="กรอกรหัสผ่าน" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-gutter-md pr-12 py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+          <button id="toggle-pin-visibility" type="button" aria-label="แสดง/ซ่อนรหัสผ่าน" class="absolute right-2 w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low inline-flex items-center justify-center">
+            <span id="toggle-pin-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+          </button>
+        </div>
+      </label>
+      <p id="admin-login-error" class="hidden font-body text-label-sm text-light-error">รหัสผ่านไม่ถูกต้อง กรุณาลองใหม่อีกครั้ง</p>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;admin-login-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button id="admin-login-submit-btn" type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">ยืนยัน</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 1b: Guest Nickname Modal -->
+  <dialog id="nickname-modal" class="fixed top-20 inset-x-0 mx-auto m-0 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-2xl max-w-md w-[calc(100%-2rem)] backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ตั้งชื่อเล่นของคุณ</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ใช้แสดงชื่อเล่นเวลาคุยในแชทและส่งคำปรึกษา (เปลี่ยนหรือลบได้ตลอด)</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;nickname-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="nickname-form" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ชื่อเล่น</span>
+        <input id="guest-nickname-input" type="text" maxlength="24" placeholder="เช่น น้องมิกซ์ / ม.5/2" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+      </label>
+      <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+        <button id="clear-nickname-btn" type="button" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">ไม่ระบุตัวตน</button>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="document.getElementById(&#39;nickname-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">บันทึกชื่อเล่น</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 2: Add Event / Appointment (Council & Admin Only) -->
+  <dialog id="add-event-modal" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-xl max-w-md w-full backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เพิ่มกิจกรรม / วันนัดหมาย</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">รายการที่เพิ่มจะแสดงบนปฏิทินให้นักเรียนทุกคนเห็นทันที</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;add-event-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="add-event-form" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ประเภท</span>
+        <select id="ev-type" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+          <option value="กิจกรรม">กิจกรรมโรงเรียน</option>
+          <option value="นัดหมาย">วันนัดหมายสภานักเรียน</option>
+        </select>
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ชื่อกิจกรรม / หัวข้อนัดหมาย</span>
+        <input id="ev-title" type="text" required placeholder="เช่น ประชุมหัวหน้าห้อง / นัดรับกระเป๋าผ้า" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+      </label>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">วันที่</span>
+          <input id="ev-date" type="date" value="2026-12-15" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">เวลา</span>
+          <input id="ev-time" type="text" value="15:30 - 17:00 น." required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+        </label>
+      </div>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">สถานที่</span>
+        <input id="ev-location" type="text" required placeholder="เช่น หอประชุมใหญ่ TNW / ห้องสภา" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+      </label>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;add-event-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">บันทึกลงปฏิทิน</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 3: Add Council Member (Admin Only) -->
+  <dialog id="add-member-modal" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-xl max-w-md w-full backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เพิ่มรายชื่อกรรมการสภา</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ระบุชื่อ หน้าที่ เบอร์ติดต่อ และ LINE ID</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;add-member-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="add-member-form" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ชื่อ-นามสกุล</span>
+        <input id="mem-name" type="text" required placeholder="เช่น ธนกร สุขใจ" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">ตำแหน่ง / หน้าที่</span>
+          <input id="mem-role" type="text" required placeholder="เช่น ฝ่ายวิชาการ" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">หมวดฝ่าย</span>
+          <select id="mem-dept" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+            <option value="บริหาร">บริหาร</option>
+            <option value="กิจกรรม">กิจกรรม</option>
+            <option value="ประชาสัมพันธ์">ประชาสัมพันธ์</option>
+            <option value="สวัสดิการ">สวัสดิการ</option>
+          </select>
+        </label>
+      </div>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">รายละเอียดหน้าที่</span>
+        <input id="mem-duty" type="text" required placeholder="เช่น ดูแลติว O-NET และกิจกรรมวิชาการ" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">คำแนะนำตัวเอง</span>
+        <input id="mem-bio" type="text" placeholder="เช่น ยินดีรับฟังทุกปัญหา ทักมาคุยกันได้ตลอดครับ!" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">รูปหน้าของตัวเอง (ไม่บังคับ)</span>
+        <input id="mem-photo" type="file" accept="image/*" class="w-full text-body-md font-body text-light-on-surface-variant file:mr-gutter-md file:py-gutter-xs file:px-gutter-md file:rounded-full file:border-0 file:bg-light-secondary-container file:text-light-on-secondary-container file:font-label file:text-label-sm">
+      </label>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">เบอร์ติดต่อ</span>
+          <input id="mem-phone" type="tel" required placeholder="081-234-5678" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">LINE ID</span>
+          <input id="mem-line" type="text" required placeholder="@line.id" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+        </label>
+      </div>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;add-member-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">เพิ่มรายชื่อ</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 4: Tote Bag Pre-order -->
+  <dialog id="preorder-modal" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-xl max-w-md w-full backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ลงชื่อพรีออเดอร์กระเป๋าผ้า TNW</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">กรอกข้อมูลเบื้องต้น แล้วทักยืนยันสลิปทาง LINE OA @newgentnw.shop</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;preorder-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="preorder-form" class="flex flex-col gap-gutter-md">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ชื่อ-นามสกุล / ชั้น-ห้อง</span>
+        <input type="text" required placeholder="เช่น มินตรา ใจดี ม.5/2" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">จำนวน (ใบ)</span>
+          <input type="number" min="1" value="1" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">LINE ID / เบอร์โทร</span>
+          <input type="text" required placeholder="สำหรับแจ้งรับของ" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+        </label>
+      </div>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;preorder-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">ยืนยันการจอง</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 5: Admin Inbox -->
+  <dialog id="inbox-modal" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-xl max-w-lg w-full backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">กล่องคำปรึกษาส่วนตัว (สำหรับสภา)</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ข้อความที่นักเรียนส่งเข้ามาจะแสดงที่นี่</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;inbox-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="inbox-list" class="flex flex-col gap-gutter-md max-h-96 overflow-y-auto"></div>
+  </dialog>
+
+  <!-- Modal 6: Site Edit (admin NEW GEN TNW only) -->
+  <dialog id="site-edit-modal" class="fixed top-20 inset-x-0 mx-auto m-0 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-2xl max-w-lg w-[calc(100%-2rem)] backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">แก้ไขข้อมูลหน้าเว็บ (admin NEW GEN TNW)</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ปรับแก้ข้อความหน้าแรกและดูข้อมูลสิทธิ์ทั้งหมดได้เฉพาะแอดมินเว็บ</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;site-edit-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="site-edit-form" class="flex flex-col gap-gutter-md">
+      <!-- Admin-only Credentials Vault -->
+      <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-sm">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">admin_panel_settings</span>
+          <span>รายชื่อและรหัสผ่านระบบ (เห็นได้เฉพาะ admin NEW GEN TNW)</span>
+        </div>
+        <p class="font-body text-label-sm text-light-on-surface">• <strong>admin NEW GEN TNW</strong> (ผู้ดูแลระบบทั้งหมด): <code class="font-mono text-light-primary">admin28276</code></p>
+        <p class="font-body text-label-sm text-light-on-surface">• <strong>CEO</strong> (ประธานสภา): <code class="font-mono text-light-primary">CEOOFSTUDENT</code></p>
+        <p class="font-body text-label-sm text-light-on-surface">• <strong>NEW GEN MEMBER</strong> (คณะกรรมการ): <code class="font-mono text-light-primary">MEMBERNEWGEN</code></p>
+      </div>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">หัวข้อหลัก (Hero Title)</span>
+        <input id="edit-hero-title" type="text" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">คำอธิบายหน้าเว็บ</span>
+        <textarea id="edit-hero-desc" rows="3" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md"></textarea>
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ราคากระเป๋าผ้า TNW</span>
+        <input id="edit-merch-price" type="text" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+      </label>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;site-edit-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">บันทึกการแก้ไข</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 6b: Edit Merch Photo & Price (Council & Admin) -->
+  <dialog id="merch-edit-modal" class="fixed top-20 inset-x-0 mx-auto m-0 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-2xl max-w-md w-[calc(100%-2rem)] backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">อัปเดตรูปภาพและราคากระเป๋าผ้า</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">สิทธิ์สำหรับสภานักเรียนและ admin NEW GEN TNW</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;merch-edit-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="merch-edit-form" class="flex flex-col gap-gutter-md">
+      <div class="rounded-lg overflow-hidden bg-light-surface-container-low border border-light-outline-variant aspect-[4/3]">
+        <img id="merch-edit-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrCK1AEdQT0OQhPrkT99xRMgei8mi6JOs0c79DVc-fmriD_7zqMzuBwUpJjBNXYwQTL51KzgW_NKfnuvnmfmDk9vh7sx61ErYTVWvVtFeTa8w8i9yFYS5K5IlwXkEOYtMhnkIQN5JD8FS2MJgbSuyt--pUG43T6SVM-6lsX_oVeth7oOYbXhY447AxPZVtdQpF28obEmpPzAQU3-WaDxEo-VhlI2l9Zi9yWwNAlJCLNU4kOwJlfH" alt="ตัวอย่างรูปกระเป๋าผ้า TNW" class="w-full h-full object-cover" data-stitch-original-src="39784cb26e2c1131===../../images/tnw_tote_bag.jpg">
+      </div>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">อัปโหลดรูปภาพกระเป๋าผ้าใหม่</span>
+        <input id="merch-photo-input" type="file" accept="image/*" class="w-full text-body-md font-body text-light-on-surface-variant file:mr-gutter-md file:py-gutter-xs file:px-gutter-md file:rounded-full file:border-0 file:bg-light-primary-container file:text-light-on-primary-container file:font-label file:text-label-sm">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ราคากระเป๋าผ้า</span>
+        <input id="merch-price-input" type="text" required placeholder="เช่น 199 THB" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">รายละเอียดสินค้า</span>
+        <textarea id="merch-desc-input" rows="3" required class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"></textarea>
+      </label>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;merch-edit-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">บันทึกรูปและราคา</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 7: Edit Member (admin NEW GEN TNW only) -->
+  <dialog id="edit-member-modal" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-xl max-w-md w-full backdrop:bg-light-inverse-surface/60">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">แก้ไขข้อมูลกรรมการสภา</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">สิทธิ์เฉพาะ admin NEW GEN TNW</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;edit-member-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <form id="edit-member-form" class="flex flex-col gap-gutter-md">
+      <input id="edit-mem-id" type="hidden">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ชื่อ-นามสกุล</span>
+        <input id="edit-mem-name" type="text" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">ตำแหน่ง / หน้าที่</span>
+        <input id="edit-mem-role" type="text" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">รายละเอียดหน้าที่</span>
+        <input id="edit-mem-duty" type="text" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">คำแนะนำตัวเอง</span>
+        <input id="edit-mem-bio" type="text" placeholder="คำแนะนำตัวเองสั้นๆ" class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface">เปลี่ยนรูปหน้าของตัวเอง</span>
+        <input id="edit-mem-photo" type="file" accept="image/*" class="w-full text-body-md font-body text-light-on-surface-variant file:mr-gutter-md file:py-gutter-xs file:px-gutter-md file:rounded-full file:border-0 file:bg-light-secondary-container file:text-light-on-secondary-container file:font-label file:text-label-sm">
+      </label>
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">เบอร์ติดต่อ</span>
+          <input id="edit-mem-phone" type="tel" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface">LINE ID</span>
+          <input id="edit-mem-line" type="text" required class="w-full rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-mono text-mono-md">
+        </label>
+      </div>
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;edit-member-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">อัปเดตข้อมูล</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Modal 8: Private Anonymous Chat Window (Text Only, No Voice/Video Call) -->
+  <dialog id="private-chat-modal" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-2xl max-w-lg w-full p-0 overflow-hidden backdrop:bg-light-inverse-surface/60">
+    <header class="bg-light-secondary text-light-on-secondary p-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div id="chat-council-avatar" class="w-11 h-11 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-title text-title-md overflow-hidden shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+        </div>
+        <div>
+          <h2 id="chat-council-name" data-design-text-token="title-md" class="font-title text-title-md">ห้องแชทคำปรึกษาส่วนตัว</h2>
+          <p id="chat-council-role" data-design-text-token="label-sm" class="font-body text-label-sm opacity-90">ผู้ดูแลด้านนี้ • ไม่เปิดเผยตัวตน</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs">
+        <span title="ปิดใช้งานการโทรและวิดีโอคอลเพื่อความเป็นส่วนตัว" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">phone_disabled</span>
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">videocam_off</span>
+          <span class="hidden sm:inline">แชทเท่านั้น</span>
+        </span>
+        <button type="button" onclick="document.getElementById(&#39;private-chat-modal&#39;).close()" aria-label="ปิดหน้าต่างแชท" class="w-8 h-8 rounded-full bg-light-inverse-surface text-light-inverse-on-surface inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="px-gutter-md py-gutter-xs bg-light-primary-container/30 border-b border-light-outline-variant flex items-center gap-gutter-xs text-light-on-surface font-body text-label-sm">
+      <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">verified_user</span>
+      <span>การสนทนานี้ไม่เปิดเผยข้อมูลส่วนตัวของคุณ และไม่สามารถโทรคุยหรือวิดีโอคอลได้</span>
+    </div>
+
+    <div id="private-chat-messages" class="p-gutter-md flex flex-col gap-gutter-sm bg-light-surface min-h-64 max-h-80 overflow-y-auto"></div>
+
+    <form id="private-chat-form" class="p-gutter-md bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center gap-gutter-sm">
+      <input id="private-chat-input" type="text" required placeholder="พิมพ์ข้อความพูดคุยแบบไม่ระบุตัวตน..." class="flex-1 rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+      <button type="submit" aria-label="ส่งข้อความแชท" class="w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container inline-flex items-center justify-center hover:brightness-95 active:scale-95 transition-transform shrink-0">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+      </button>
+    </form>
+  </dialog>
+
+  <!-- Floating Side Shortcut Dock -->
+  <nav aria-label="ปุ่มทางลัดข้าง" class="fixed right-gutter-md top-1/2 -translate-y-1/2 z-40 hidden md:flex flex-col gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container-lowest/95 border border-light-outline-variant shadow-lg">
+    <button type="button" onclick="navigateSection(&#39;top&#39;)" aria-label="หน้าแรก" class="side-shortcut-btn group relative w-10 h-10 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute right-12 px-gutter-sm py-gutter-xs rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm whitespace-nowrap shadow-md">หน้าแรก</span>
+    </button>
+    <button type="button" onclick="navigateSection(&#39;calendar&#39;)" aria-label="ปฏิทินกิจกรรม" class="side-shortcut-btn group relative w-10 h-10 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute right-12 px-gutter-sm py-gutter-xs rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm whitespace-nowrap shadow-md">ปฏิทินกิจกรรม</span>
+    </button>
+    <button type="button" onclick="navigateSection(&#39;council&#39;)" aria-label="ทำเนียบสภานักเรียน" class="side-shortcut-btn group relative w-10 h-10 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute right-12 px-gutter-sm py-gutter-xs rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm whitespace-nowrap shadow-md">ทำเนียบสภา</span>
+    </button>
+    <button type="button" onclick="navigateSection(&#39;consultation&#39;)" aria-label="กล่องคำปรึกษาส่วนตัว" class="side-shortcut-btn group relative w-10 h-10 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">forum</span>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute right-12 px-gutter-sm py-gutter-xs rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm whitespace-nowrap shadow-md">กล่องคำปรึกษา</span>
+    </button>
+    <button type="button" onclick="navigateSection(&#39;merch&#39;)" aria-label="พรีออเดอร์กระเป๋าผ้า TNW" class="side-shortcut-btn group relative w-10 h-10 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-primary-container hover:text-light-on-primary-container transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+      <span class="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-state-change absolute right-12 px-gutter-sm py-gutter-xs rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-sm whitespace-nowrap shadow-md">กระเป๋าผ้า TNW</span>
+    </button>
+  </nav>
+
+  <!-- Floating Side Chat Widget ("คุยกับสภา") -->
+  <div id="side-chat-widget" class="fixed right-gutter-md bottom-gutter-lg z-40 flex flex-col items-end gap-gutter-sm">
+    <!-- Expandable Side Chat Drawer -->
+    <section id="side-chat-drawer" aria-label="แชทข้างจอคุยกับสภานักเรียน" class="hidden w-80 sm:w-96 max-w-[calc(100vw-2rem)] rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-2xl overflow-hidden flex-col">
+      <header class="p-gutter-md bg-light-secondary text-light-on-secondary flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+          </div>
+          <div>
+            <p class="font-title text-title-md">แชทกับสภานักเรียน</p>
+            <p class="font-body text-label-sm opacity-90">ไม่เปิดเผยตัวตน • ข้อความเท่านั้น</p>
+          </div>
+        </div>
+        <button id="side-chat-close-btn" type="button" aria-label="พับหน้าต่างแชท" class="w-8 h-8 rounded-full bg-light-inverse-surface/20 text-light-on-secondary inline-flex items-center justify-center hover:bg-light-inverse-surface/30">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="px-gutter-md py-gutter-xs bg-light-surface-container-low border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+        <label for="side-chat-target" class="font-label text-label-sm text-light-on-surface-variant shrink-0">คุยกับ:</label>
+        <select id="side-chat-target" class="flex-1 rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-body text-label-sm text-light-on-surface">
+          <option value="สภานักเรียนส่วนรวม">สภานักเรียนส่วนรวม</option>
+          <option value="ภานุพงศ์ (ประธานสภา)">ภานุพงศ์ (ประธานสภา)</option>
+          <option value="กฤตภาส (ฝ่ายสวัสดิการ)">กฤตภาส (ฝ่ายสวัสดิการ)</option>
+          <option value="ชญานิศ (ประชาสัมพันธ์)">ชญานิศ (ประชาสัมพันธ์)</option>
+        </select>
+      </div>
+
+      <div id="side-chat-messages" class="p-gutter-md flex flex-col gap-gutter-sm bg-light-surface h-64 overflow-y-auto"></div>
+
+      <form id="side-chat-form" class="p-gutter-sm bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center gap-gutter-xs">
+        <input id="side-chat-input" type="text" required placeholder="พิมพ์ข้อความคุยกับสภา..." class="flex-1 rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container">
+        <button type="submit" aria-label="ส่งข้อความ" class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container inline-flex items-center justify-center hover:brightness-95 active:scale-95 transition-transform shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+        </button>
+      </form>
+    </section>
+
+    <!-- Floating Toggle Button -->
+    <button id="side-chat-toggle-btn" type="button" aria-expanded="false" aria-controls="side-chat-drawer" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container border border-light-primary shadow-xl font-label text-label-lg hover:brightness-95 active:scale-95 transition-transform duration-state-change">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-lg">คุยกับสภา</span>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-24 right-gutter-md z-50 hidden items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-inverse-surface text-light-inverse-on-surface shadow-lg font-label text-label-lg">
+    <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="toast-message">คัดลอกเรียบร้อย</span>
+  </div>
+
+  <script>
+    // Cross-OS safe <dialog> polyfill for older Safari/iOS/Android WebViews
+    if (typeof HTMLDialogElement !== 'undefined') {
+      const origShowModal = HTMLDialogElement.prototype.showModal;
+      const origClose = HTMLDialogElement.prototype.close;
+      HTMLDialogElement.prototype.showModal = function() {
+        try {
+          this.style.top = Math.max(64, (window.scrollY || 0) + 64) + 'px';
+          if (origShowModal) return origShowModal.call(this);
+        } catch (e) {}
+        this.setAttribute('open', 'open');
+        this.style.display = 'block';
+        this.style.zIndex = '60';
+      };
+      HTMLDialogElement.prototype.close = function() {
+        try {
+          if (origClose) return origClose.call(this);
+        } catch (e) {}
+        this.removeAttribute('open');
+        this.style.display = 'none';
+      };
+    }
+
+    let currentRole = 'guest'; // 'guest' | 'council' | 'president' | 'admin'
+    let guestNickname = '';
+    try { guestNickname = localStorage.getItem('tnw_guest_nickname') || ''; } catch (err) {}
+    let currentYear = 2026;
+    let currentMonth = 11; // December (0-indexed)
+    let selectedDateStr = '2026-12-10';
+    let currentFilter = 'all';
+
+    const thaiMonths = ['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+
+    const defaultEvents = [
+      { id: 1, type: 'กิจกรรม', date: '2026-12-10', title: 'เปิดรับพรีออเดอร์กระเป๋าผ้า TNW รอบแรก', time: '08:30 - 16:30 น.', location: 'บูธสภานักเรียน หน้าอาคาร 1' },
+      { id: 2, type: 'นัดหมาย', date: '2026-12-12', title: 'ประชุมตัวแทนห้องเตรียมงานกีฬาสี', time: '15:30 - 17:00 น.', location: 'ห้องประชุมสภานักเรียน' },
+      { id: 3, type: 'กิจกรรม', date: '2026-12-18', title: 'TNW Music & Acoustic Break', time: '12:00 - 13:00 น.', location: 'ลานอเนกประสงค์' },
+      { id: 4, type: 'กิจกรรม', date: '2026-12-24', title: 'กิจกรรมส่งความสุขคริสต์มาส NEW GEN', time: '09:00 - 15:00 น.', location: 'สนามหญ้ากลางโรงเรียน' },
+      { id: 5, type: 'กิจกรรม', date: '2026-12-25', title: 'ตลาดนัดนักเรียนและประกวดแต่งกาย', time: '10:00 - 15:30 น.', location: 'โดมอเนกประสงค์' },
+      { id: 6, type: 'นัดหมาย', date: '2026-12-30', title: 'สรุปยอดกิจกรรมส่งท้ายปี 2569', time: '14:00 - 16:00 น.', location: 'ห้องสภานักเรียน' }
+    ];
+
+    let events = defaultEvents.slice();
+    try {
+      const savedEv = localStorage.getItem('tnw_calendar_events');
+      if (savedEv) {
+        const parsed = JSON.parse(savedEv);
+        if (Array.isArray(parsed) && parsed.length > 0) events = parsed;
+      }
+    } catch (err) {}
+
+    function saveEvents() {
+      try { localStorage.setItem('tnw_calendar_events', JSON.stringify(events)); } catch (err) {}
+    }
+
+    const members = [
+      { id: 1, name: 'ภานุพงศ์ วัฒนากูล', role: 'ประธานสภานักเรียน', dept: 'บริหาร', duty: 'ดูแลภาพรวมการดำเนินงานสภา และประสานงานกับฝ่ายบริหารโรงเรียน', bio: 'สวัสดีครับน้องๆ ทุกคน มีอะไรอยากให้โรงเรียนดีขึ้น ทักมาคุยกันได้เสมอครับ!', photo: '', phone: '089-412-8831', line: '@panu.tnw' },
+      { id: 2, name: 'ณัฐณิชา ศรีสวัสดิ์', role: 'รองประธานฝ่ายกิจกรรม', dept: 'กิจกรรม', duty: 'วางแผนตารางกิจกรรมโรงเรียน กีฬาสี และงานเทศกาลตลอดปี', bio: 'สายกิจกรรมตัวจริง ใครมีไอเดียงานสนุกๆ มาแชร์กันได้เลยค่ะ', photo: '', phone: '082-774-1920', line: '@nicha.act' },
+      { id: 3, name: 'ปวริศร์ ใจมั่น', role: 'เลขานุการและเหรัญญิก', dept: 'บริหาร', duty: 'จัดทำบันทึกการประชุม เอกสารโครงการ และดูแลงบประมาณสภา', bio: 'พร้อมดูแลเรื่องเอกสารโครงการและงบประมาณชมรมอย่างโปร่งใสครับ', photo: '', phone: '091-553-0428', line: '@pawarit.sec' },
+      { id: 4, name: 'ชญานิศ รัตนวงศ์', role: 'หัวหน้าฝ่ายประชาสัมพันธ์', dept: 'ประชาสัมพันธ์', duty: 'ดูแลเพจ NEW GEN TNW โปสเตอร์ประชาสัมพันธ์ และพรีออเดอร์กระเป๋าผ้า', bio: 'ติดต่อสอบถามเรื่องกระเป๋าผ้า TNW หรือฝากประชาสัมพันธ์กิจกรรมทักมาได้เลย!', photo: '', phone: '086-901-3345', line: '@chayanit.pr' },
+      { id: 5, name: 'กฤตภาส แสงจันทร์', role: 'หัวหน้าฝ่ายสวัสดิการ', dept: 'สวัสดิการ', duty: 'ดูแลกล่องคำปรึกษาส่วนตัว รับเรื่องร้องเรียน และความเรียบร้อยในโรงเรียน', bio: 'พร้อมรับฟังทุกเรื่องอย่างเป็นความลับ ไม่ต้องเกรงใจนะครับ', photo: '', phone: '094-228-7109', line: '@krittapas.care' },
+      { id: 6, name: 'พิชญาภา อินทร์ทอง', role: 'กรรมการฝ่ายกิจกรรมและกีฬา', dept: 'กิจกรรม', duty: 'ประสานงานชมรม ดนตรีพักเที่ยง และกิจกรรมจิตอาสา', bio: 'เจอกันที่ลานกิจกรรมและสนามกีฬาได้ทุกพักเที่ยงเลยค่ะ!', photo: '', phone: '085-630-4412', line: '@pitcha.sport' }
+    ];
+
+    const inboxMessages = [
+      { id: 'TNW-104', recipient: 'กฤตภาส (สวัสดิการ)', topic: 'เรื่องสวัสดิการ/สิ่งอำนวยความสะดวก', sender: 'ไม่ระบุตัวตน', message: 'อยากให้เพิ่มจุดเติมน้ำดื่มเย็นบริเวณอาคาร 3 ครับ ช่วงพักเที่ยงคิวยาวมาก', time: '10 ธ.ค. 11:20' },
+      { id: 'TNW-105', recipient: 'สภานักเรียนส่วนรวม', topic: 'เสนอแนะกิจกรรมโรงเรียน', sender: 'ม.4/3', message: 'อยากให้จัดบอร์ดเกมคลายเครียดช่วงพักกลางวันเดือนละครั้งครับ', time: '10 ธ.ค. 14:05' }
+    ];
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2600);
+    }
+
+    function fallbackCopy(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch (e) {}
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => {
+          fallbackCopy(text);
+          showToast(msg);
+        });
+      } else {
+        fallbackCopy(text);
+        showToast(msg);
+      }
+    }
+
+    function formatThaiDate(dateStr) {
+      const [y, m, d] = dateStr.split('-').map(Number);
+      return `${d} ${thaiMonths[m - 1]} ${y + 543}`;
+    }
+
+    function renderCalendar() {
+      const grid = document.getElementById('calendar-days-grid');
+      const label = document.getElementById('calendar-month-label');
+      label.textContent = `${thaiMonths[currentMonth]} ${currentYear + 543}`;
+      grid.innerHTML = '';
+
+      const firstDay = new Date(currentYear, currentMonth, 1).getDay();
+      const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+
+      for (let i = 0; i < firstDay; i++) {
+        const empty = document.createElement('div');
+        empty.className = 'h-14 md:h-16 rounded-md bg-light-surface-container-low/40';
+        grid.appendChild(empty);
+      }
+
+      for (let day = 1; day <= daysInMonth; day++) {
+        const dateStr = `${currentYear}-${String(currentMonth + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+        const dayEvents = events.filter(e => e.date === dateStr);
+        const isSelected = dateStr === selectedDateStr;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `h-14 md:h-16 rounded-md p-gutter-xs flex flex-col items-center justify-between border transition-transform duration-state-change active:scale-95 ${
+          isSelected
+            ? 'bg-light-primary-container text-light-on-primary-container border-light-primary shadow-sm'
+            : 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:bg-light-surface-container-low'
+        }`;
+
+        const num = document.createElement('span');
+        num.className = 'font-mono text-mono-md tabular-nums';
+        num.textContent = day;
+        btn.appendChild(num);
+
+        if (dayEvents.length > 0) {
+          const dot = document.createElement('span');
+          dot.className = `px-gutter-xs rounded-full font-label text-label-sm ${
+            isSelected ? 'bg-light-secondary text-light-on-secondary' : 'bg-light-primary-container text-light-on-primary-container'
+          }`;
+          dot.textContent = `${dayEvents.length} กิจกรรม`;
+          btn.appendChild(dot);
+        } else {
+          const spacer = document.createElement('span');
+          spacer.className = 'h-4';
+          btn.appendChild(spacer);
+        }
+
+        btn.addEventListener('click', () => {
+          selectedDateStr = dateStr;
+          renderCalendar();
+          renderSelectedDateEvents();
+        });
+        grid.appendChild(btn);
+      }
+
+      document.getElementById('stat-events').textContent = events.filter(e => e.date.startsWith(`${currentYear}-${String(currentMonth + 1).padStart(2, '0')}`)).length;
+    }
+
+    function canEditCouncil() {
+      return currentRole === 'council' || currentRole === 'president' || currentRole === 'admin';
+    }
+
+    function canEditQR() {
+      return currentRole === 'president' || currentRole === 'admin';
+    }
+
+    function openAddEventForDate(dateStr) {
+      if (!canEditCouncil()) {
+        showToast('เฉพาะสภานักเรียนเท่านั้น กรุณาเข้าสู่โหมดสภา');
+        document.getElementById('admin-login-modal').showModal();
+        return;
+      }
+      document.getElementById('ev-date').value = dateStr || selectedDateStr;
+      document.getElementById('add-event-modal').showModal();
+    }
+
+    function renderSelectedDateEvents() {
+      document.getElementById('selected-date-heading').textContent = formatThaiDate(selectedDateStr);
+      const container = document.getElementById('selected-date-events');
+      const dayEvents = events.filter(e => e.date === selectedDateStr);
+
+      const quickAddBtn = canEditCouncil()
+        ? `<button type="button" onclick="openAddEventForDate('${selectedDateStr}')" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:brightness-95 active:scale-95 transition-transform">
+             <span class="material-symbols-outlined text-label-lg" aria-hidden="true">add_circle</span>
+             <span>เพิ่มนัดหมาย / กิจกรรมวันนี้</span>
+           </button>`
+        : '';
+
+      if (dayEvents.length === 0) {
+        container.innerHTML = `
+          <div class="rounded-lg bg-light-surface-container-low p-gutter-md text-center flex flex-col items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">event_available</span>
+            <p class="font-body text-body-md text-light-on-surface-variant">ไม่มีกิจกรรมหรือนัดหมายในวันนี้</p>
+            ${quickAddBtn}
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = dayEvents.map(ev => `
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="inline-flex self-start px-gutter-sm py-gutter-xs rounded-full ${ev.type === 'นัดหมาย' ? 'bg-light-secondary-container text-light-on-secondary-container' : 'bg-light-primary-container text-light-on-primary-container'} font-label text-label-sm">${ev.type || 'กิจกรรม'}</span>
+              <h4 class="font-title text-title-md text-light-on-surface text-balance">${ev.title}</h4>
+            </div>
+            ${currentRole === 'admin' ? `<button type="button" onclick="deleteEvent(${ev.id})" aria-label="ลบกิจกรรม" class="text-light-error hover:opacity-80 shrink-0"><span class="material-symbols-outlined text-title-md">delete</span></button>` : ''}
+          </div>
+          <div class="flex items-center gap-gutter-xs text-light-primary font-label text-label-sm">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">schedule</span>
+            <span>${ev.time}</span>
+          </div>
+          <div class="flex items-center gap-gutter-xs text-light-on-surface-variant font-body text-label-sm">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">location_on</span>
+            <span>${ev.location}</span>
+          </div>
+        </article>
+      `).join('') + quickAddBtn;
+    }
+
+    function deleteEvent(id) {
+      if (currentRole !== 'admin') return;
+      const idx = events.findIndex(e => e.id === id);
+      if (idx !== -1) {
+        events.splice(idx, 1);
+        saveEvents();
+        renderCalendar();
+        renderSelectedDateEvents();
+        showToast('ลบกิจกรรมเรียบร้อย');
+      }
+    }
+
+    function openEditMember(id) {
+      if (!canEditCouncil()) return;
+      const m = members.find(item => item.id === id);
+      if (!m) return;
+      document.getElementById('edit-mem-id').value = m.id;
+      document.getElementById('edit-mem-name').value = m.name;
+      document.getElementById('edit-mem-role').value = m.role;
+      document.getElementById('edit-mem-duty').value = m.duty;
+      document.getElementById('edit-mem-bio').value = m.bio || '';
+      document.getElementById('edit-mem-photo').value = '';
+      document.getElementById('edit-mem-phone').value = m.phone;
+      document.getElementById('edit-mem-line').value = m.line;
+      document.getElementById('edit-member-modal').showModal();
+    }
+
+    function deleteMember(id) {
+      if (currentRole !== 'admin') return;
+      const idx = members.findIndex(m => m.id === id);
+      if (idx !== -1) {
+        members.splice(idx, 1);
+        renderMembers();
+        showToast('ลบรายชื่อเรียบร้อย');
+      }
+    }
+
+    function renderMembers() {
+      const grid = document.getElementById('council-grid');
+      const filtered = currentFilter === 'all' ? members : members.filter(m => m.dept === currentFilter);
+      document.getElementById('stat-members').textContent = members.length;
+
+      grid.innerHTML = filtered.map(m => `
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <div class="w-12 h-12 rounded-full bg-light-primary-container text-light-on-primary-container border border-light-outline-variant flex items-center justify-center overflow-hidden shrink-0">
+                  ${m.photo ? `<img src="${m.photo}" alt="รูปของ ${m.name}" class="w-full h-full object-cover">` : `<span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>`}
+                </div>
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">${m.name}</h3>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">${m.role}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">${m.dept}</span>
+                ${canEditCouncil() ? `<button type="button" onclick="openEditMember(${m.id})" aria-label="แก้ไข" class="w-7 h-7 rounded-full bg-light-surface-container-low text-light-on-surface inline-flex items-center justify-center hover:bg-light-surface-container-high"><span class="material-symbols-outlined text-label-lg">edit</span></button>` : ''}
+                ${currentRole === 'admin' ? `<button type="button" onclick="deleteMember(${m.id})" aria-label="ลบ" class="w-7 h-7 rounded-full bg-light-error-container text-light-on-error-container inline-flex items-center justify-center"><span class="material-symbols-outlined text-label-lg">delete</span></button>` : ''}
+              </div>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">${m.duty}</p>
+            ${m.bio ? `<p class="rounded-md bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-label-sm text-light-on-surface text-pretty">“${m.bio}”</p>` : ''}
+          </div>
+
+          <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">call</span>
+                ${m.phone}
+              </span>
+              <button type="button" onclick="copyText('${m.phone}', 'คัดลอกเบอร์ ${m.phone} แล้ว')" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low hover:bg-light-surface-container-high font-label text-label-sm text-light-on-surface transition-colors shrink-0 whitespace-nowrap">คัดลอกเบอร์</button>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">chat_bubble</span>
+                LINE: ${m.line}
+              </span>
+              <button type="button" onclick="copyText('${m.line}', 'คัดลอก LINE ${m.line} แล้ว')" class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm hover:brightness-95 transition-colors shrink-0 whitespace-nowrap">คัดลอก LINE</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function updateAdminUI() {
+      const badge = document.getElementById('role-badge');
+      const badgeText = document.getElementById('role-badge-text');
+      const toggleText = document.getElementById('admin-toggle-text');
+      const lockIcon = document.getElementById('admin-lock-icon');
+      const siteEditBtn = document.getElementById('admin-site-edit-btn');
+      const addEvIcon = document.getElementById('add-event-icon');
+      const addEvLabel = document.getElementById('add-event-label');
+      const addMemIcon = document.getElementById('add-member-icon');
+      const addMemLabel = document.getElementById('add-member-label');
+      const inboxBtn = document.getElementById('view-inbox-btn');
+      const councilQrIcon = document.getElementById('council-qr-lock-icon');
+      const merchQrIcon = document.getElementById('merch-qr-lock-icon');
+      const editMerchIcon = document.getElementById('edit-merch-icon');
+      const editMerchLabel = document.getElementById('edit-merch-label');
+      const nicknameBtn = document.getElementById('guest-nickname-btn');
+
+      if (currentRole === 'admin') {
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm';
+        badgeText.textContent = 'admin NEW GEN TNW (แก้ไขได้ทั้งหมด)';
+        siteEditBtn.classList.remove('hidden');
+        if (nicknameBtn) nicknameBtn.classList.add('hidden');
+      } else if (currentRole === 'president') {
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm';
+        badgeText.textContent = 'CEO (แก้ไข + ใส่ QR ได้)';
+        siteEditBtn.classList.add('hidden');
+        if (nicknameBtn) nicknameBtn.classList.add('hidden');
+      } else if (currentRole === 'council') {
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm';
+        badgeText.textContent = 'NEW GEN MEMBER';
+        siteEditBtn.classList.add('hidden');
+        if (nicknameBtn) nicknameBtn.classList.add('hidden');
+      } else {
+        badge.className = 'hidden sm:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0 whitespace-nowrap';
+        badgeText.textContent = guestNickname ? `ผู้เยี่ยมชม: ${guestNickname}` : 'ผู้เยี่ยมชม';
+        siteEditBtn.classList.add('hidden');
+        if (nicknameBtn) nicknameBtn.classList.remove('hidden');
+      }
+
+      if (canEditCouncil()) {
+        toggleText.textContent = 'ออกจากระบบ';
+        lockIcon.textContent = 'lock_open';
+        addEvIcon.textContent = 'add_circle';
+        addEvLabel.textContent = 'เพิ่มกิจกรรมใหม่';
+        addMemIcon.textContent = 'person_add';
+        addMemLabel.textContent = 'เพิ่มรายชื่อสภา';
+        editMerchIcon.textContent = 'edit';
+        editMerchLabel.textContent = 'แก้ไขรูป/ราคา';
+        inboxBtn.classList.remove('hidden');
+      } else {
+        toggleText.textContent = 'เข้าสู่ระบบ';
+        lockIcon.textContent = 'lock';
+        addEvIcon.textContent = 'lock';
+        addEvLabel.textContent = 'เพิ่มกิจกรรม (เฉพาะสภา)';
+        addMemIcon.textContent = 'lock';
+        addMemLabel.textContent = 'เพิ่มรายชื่อสภา (เฉพาะสภา)';
+        editMerchIcon.textContent = 'lock';
+        editMerchLabel.textContent = 'แก้ไข (เฉพาะสภา)';
+        inboxBtn.classList.add('hidden');
+      }
+
+      if (canEditQR()) {
+        councilQrIcon.textContent = 'upload';
+        merchQrIcon.textContent = 'upload';
+      } else {
+        councilQrIcon.textContent = 'lock';
+        merchQrIcon.textContent = 'lock';
+      }
+
+      renderSelectedDateEvents();
+      renderMembers();
+    }
+
+    // Event Listeners
+    document.getElementById('prev-month-btn').addEventListener('click', () => {
+      currentMonth--;
+      if (currentMonth < 0) { currentMonth = 11; currentYear--; }
+      renderCalendar();
+    });
+
+    document.getElementById('next-month-btn').addEventListener('click', () => {
+      currentMonth++;
+      if (currentMonth > 11) { currentMonth = 0; currentYear++; }
+      renderCalendar();
+    });
+
+    function openLoginModal() {
+      const modal = document.getElementById('admin-login-modal');
+      const errEl = document.getElementById('admin-login-error');
+      const pinInput = document.getElementById('admin-pin-input');
+      errEl.classList.add('hidden');
+      pinInput.value = '';
+      pinInput.type = 'password';
+      document.getElementById('toggle-pin-icon').textContent = 'visibility';
+      modal.style.top = Math.max(80, (window.scrollY || 0) + 80) + 'px';
+      if (typeof modal.showModal === 'function') {
+        if (!modal.open) modal.showModal();
+      } else {
+        modal.setAttribute('open', 'open');
+      }
+      setTimeout(() => pinInput.focus(), 50);
+    }
+
+    document.getElementById('toggle-pin-visibility').addEventListener('click', () => {
+      const pinInput = document.getElementById('admin-pin-input');
+      const icon = document.getElementById('toggle-pin-icon');
+      const isPassword = pinInput.type === 'password';
+      pinInput.type = isPassword ? 'text' : 'password';
+      icon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    document.getElementById('admin-toggle-btn').addEventListener('click', () => {
+      if (canEditCouncil()) {
+        currentRole = 'guest';
+        updateAdminUI();
+        showToast('ออกจากระบบแล้ว กลับสู่โหมดผู้เยี่ยมชม');
+      } else {
+        openLoginModal();
+      }
+    });
+
+    document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const raw = document.getElementById('admin-pin-input').value.trim();
+      const pw = raw.toLowerCase();
+      const modal = document.getElementById('admin-login-modal');
+      if (pw === 'admin28276') {
+        currentRole = 'admin';
+        updateAdminUI();
+        if (typeof modal.close === 'function') modal.close();
+        else modal.removeAttribute('open');
+        showToast('ยินดีต้อนรับ admin NEW GEN TNW (แก้ไขได้ทั้งหมด)');
+      } else if (pw === 'ceoofstudent') {
+        currentRole = 'president';
+        updateAdminUI();
+        if (typeof modal.close === 'function') modal.close();
+        else modal.removeAttribute('open');
+        showToast('ยินดีต้อนรับ CEO (ประธานสภา) เรียบร้อย');
+      } else if (pw === 'membernewgen') {
+        currentRole = 'council';
+        updateAdminUI();
+        if (typeof modal.close === 'function') modal.close();
+        else modal.removeAttribute('open');
+        showToast('ยินดีต้อนรับ NEW GEN MEMBER (คณะกรรมการ) เรียบร้อย');
+      } else {
+        document.getElementById('admin-login-error').classList.remove('hidden');
+      }
+    });
+
+    document.getElementById('admin-site-edit-btn').addEventListener('click', () => {
+      if (currentRole !== 'admin') return;
+      document.getElementById('edit-hero-title').value = document.getElementById('hero-title').textContent.trim();
+      document.getElementById('edit-hero-desc').value = document.getElementById('hero-desc').textContent.trim();
+      document.getElementById('edit-merch-price').value = document.getElementById('merch-price').textContent.trim();
+      const modal = document.getElementById('site-edit-modal');
+      modal.style.top = Math.max(80, (window.scrollY || 0) + 80) + 'px';
+      modal.showModal();
+    });
+
+    document.getElementById('site-edit-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('hero-title').textContent = document.getElementById('edit-hero-title').value;
+      document.getElementById('hero-desc').textContent = document.getElementById('edit-hero-desc').value;
+      document.getElementById('merch-price').textContent = document.getElementById('edit-merch-price').value;
+      document.getElementById('site-edit-modal').close();
+      showToast('อัปเดตข้อมูลหน้าเว็บเรียบร้อย');
+    });
+
+    let pendingMerchPhoto = '';
+    function loadSavedMerch() {
+      try {
+        const raw = localStorage.getItem('tnw_merch_data');
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (data.price) document.getElementById('merch-price').textContent = data.price;
+        if (data.desc) document.getElementById('merch-desc').textContent = data.desc;
+        if (data.photo) document.getElementById('merch-img').src = data.photo;
+      } catch (err) {}
+    }
+
+    document.getElementById('edit-merch-btn').addEventListener('click', () => {
+      if (!canEditCouncil()) {
+        showToast('เฉพาะสภานักเรียนและ admin เท่านั้นที่แก้ไขรูป/ราคากระเป๋าผ้าได้');
+        openLoginModal();
+        return;
+      }
+      pendingMerchPhoto = '';
+      document.getElementById('merch-photo-input').value = '';
+      document.getElementById('merch-edit-preview').src = document.getElementById('merch-img').src;
+      document.getElementById('merch-price-input').value = document.getElementById('merch-price').textContent.trim();
+      document.getElementById('merch-desc-input').value = document.getElementById('merch-desc').textContent.trim();
+      const modal = document.getElementById('merch-edit-modal');
+      modal.style.top = Math.max(80, (window.scrollY || 0) + 80) + 'px';
+      modal.showModal();
+    });
+
+    document.getElementById('merch-photo-input').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        pendingMerchPhoto = ev.target.result;
+        document.getElementById('merch-edit-preview').src = pendingMerchPhoto;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById('merch-edit-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const newPrice = document.getElementById('merch-price-input').value.trim();
+      const newDesc = document.getElementById('merch-desc-input').value.trim();
+      const newPhoto = pendingMerchPhoto || document.getElementById('merch-img').src;
+
+      document.getElementById('merch-price').textContent = newPrice;
+      document.getElementById('merch-desc').textContent = newDesc;
+      document.getElementById('merch-img').src = newPhoto;
+
+      try {
+        localStorage.setItem('tnw_merch_data', JSON.stringify({
+          price: newPrice,
+          desc: newDesc,
+          photo: pendingMerchPhoto ? newPhoto : (localStorage.getItem('tnw_merch_data') ? JSON.parse(localStorage.getItem('tnw_merch_data')).photo : '')
+        }));
+      } catch (err) {}
+
+      document.getElementById('merch-edit-modal').close();
+      showToast('อัปเดตรูปภาพและราคากระเป๋าผ้าเรียบร้อย');
+    });
+
+    loadSavedMerch();
+
+    document.getElementById('edit-member-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const id = Number(document.getElementById('edit-mem-id').value);
+      const m = members.find(item => item.id === id);
+      if (m) {
+        m.name = document.getElementById('edit-mem-name').value;
+        m.role = document.getElementById('edit-mem-role').value;
+        m.duty = document.getElementById('edit-mem-duty').value;
+        m.bio = document.getElementById('edit-mem-bio').value.trim();
+        m.phone = document.getElementById('edit-mem-phone').value;
+        m.line = document.getElementById('edit-mem-line').value;
+        const photoInput = document.getElementById('edit-mem-photo');
+        if (photoInput.files && photoInput.files[0]) {
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            m.photo = ev.target.result;
+            renderMembers();
+          };
+          reader.readAsDataURL(photoInput.files[0]);
+        } else {
+          renderMembers();
+        }
+        showToast('อัปเดตข้อมูลกรรมการสภาแล้ว');
+      }
+      document.getElementById('edit-member-modal').close();
+    });
+
+    // QR Code Upload Handlers (Only admin NEW GEN TNW & President)
+    function handleQrUpload(inputEl, previewEl, labelEl, successMsg) {
+      const file = inputEl.files && inputEl.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        previewEl.innerHTML = `<img src="${ev.target.result}" alt="LINE QR Code" class="w-full h-full object-cover">`;
+        labelEl.textContent = 'เปลี่ยน QR Code';
+        showToast(successMsg);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    document.getElementById('upload-council-qr-btn').addEventListener('click', () => {
+      if (!canEditQR()) {
+        showToast('เฉพาะ admin NEW GEN TNW และประธานสภาเท่านั้นที่ใส่ QR Code ได้');
+        document.getElementById('admin-login-modal').showModal();
+        return;
+      }
+      document.getElementById('council-qr-input').click();
+    });
+
+    document.getElementById('council-qr-input').addEventListener('change', () => {
+      handleQrUpload(
+        document.getElementById('council-qr-input'),
+        document.getElementById('council-qr-preview'),
+        document.getElementById('council-qr-btn-label'),
+        'อัปโหลด QR Code ไลน์สภาเรียบร้อย'
+      );
+    });
+
+    document.getElementById('upload-merch-qr-btn').addEventListener('click', () => {
+      if (!canEditQR()) {
+        showToast('เฉพาะ admin NEW GEN TNW และประธานสภาเท่านั้นที่ใส่ QR Code ได้');
+        document.getElementById('admin-login-modal').showModal();
+        return;
+      }
+      document.getElementById('merch-qr-input').click();
+    });
+
+    document.getElementById('merch-qr-input').addEventListener('change', () => {
+      handleQrUpload(
+        document.getElementById('merch-qr-input'),
+        document.getElementById('merch-qr-preview'),
+        document.getElementById('merch-qr-btn-label'),
+        'อัปโหลด QR Code ไลน์พรีออเดอร์เรียบร้อย'
+      );
+    });
+
+    document.getElementById('add-event-btn').addEventListener('click', () => {
+      if (!canEditCouncil()) {
+        showToast('เฉพาะสภานักเรียนเท่านั้น กรุณาเข้าสู่โหมดสภา');
+        document.getElementById('admin-login-modal').showModal();
+        return;
+      }
+      document.getElementById('ev-date').value = selectedDateStr;
+      document.getElementById('add-event-modal').showModal();
+    });
+
+    document.getElementById('add-event-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const dateVal = document.getElementById('ev-date').value;
+      const evType = document.getElementById('ev-type').value || 'กิจกรรม';
+      events.push({
+        id: Date.now(),
+        type: evType,
+        date: dateVal,
+        title: document.getElementById('ev-title').value,
+        time: document.getElementById('ev-time').value,
+        location: document.getElementById('ev-location').value
+      });
+      const [y, m] = dateVal.split('-').map(Number);
+      if (y && m) {
+        currentYear = y;
+        currentMonth = m - 1;
+      }
+      selectedDateStr = dateVal;
+      saveEvents();
+      renderCalendar();
+      renderSelectedDateEvents();
+      document.getElementById('add-event-modal').close();
+      e.target.reset();
+      showToast(`เพิ่ม${evType}ลงปฏิทินแล้ว`);
+    });
+
+    document.getElementById('add-member-btn').addEventListener('click', () => {
+      if (!canEditCouncil()) {
+        showToast('คนภายนอกไม่สามารถเพิ่มรายชื่อได้ กรุณาเข้าสู่โหมดสภา');
+        document.getElementById('admin-login-modal').showModal();
+        return;
+      }
+      document.getElementById('add-member-modal').showModal();
+    });
+
+    document.getElementById('add-member-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const newMember = {
+        id: Date.now(),
+        name: document.getElementById('mem-name').value,
+        role: document.getElementById('mem-role').value,
+        dept: document.getElementById('mem-dept').value,
+        duty: document.getElementById('mem-duty').value,
+        bio: document.getElementById('mem-bio').value.trim(),
+        photo: '',
+        phone: document.getElementById('mem-phone').value,
+        line: document.getElementById('mem-line').value
+      };
+      const photoInput = document.getElementById('mem-photo');
+      if (photoInput.files && photoInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          newMember.photo = ev.target.result;
+          members.push(newMember);
+          renderMembers();
+        };
+        reader.readAsDataURL(photoInput.files[0]);
+      } else {
+        members.push(newMember);
+        renderMembers();
+      }
+      document.getElementById('add-member-modal').close();
+      e.target.reset();
+      showToast('เพิ่มรายชื่อกรรมการสภาเรียบร้อย');
+    });
+
+    document.querySelectorAll('.filter-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-chip').forEach(b => {
+          b.className = b === btn
+            ? 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg transition-colors'
+            : 'filter-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-lg hover:bg-light-surface-container-high transition-colors';
+        });
+        renderMembers();
+      });
+    });
+
+    // Private Anonymous Chat Logic (Text only, no voice/video call)
+    const chatMessages = [];
+    function renderChatMessages() {
+      const box = document.getElementById('private-chat-messages');
+      box.innerHTML = chatMessages.map(msg => {
+        const isUser = msg.from === 'user';
+        return `
+          <div class="flex flex-col ${isUser ? 'items-end' : 'items-start'}">
+            <div class="max-w-[85%] rounded-xl px-gutter-md py-gutter-sm ${isUser ? 'bg-light-primary-container text-light-on-primary-container' : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface'}">
+              <p class="font-body text-body-md text-pretty">${msg.text}</p>
+            </div>
+            <span class="font-body text-label-sm text-light-on-surface-variant mt-gutter-xs">${isUser ? (guestNickname ? `คุณ (${guestNickname})` : 'คุณ (ไม่ระบุตัวตน)') : msg.senderLabel} • ${msg.time}</span>
+          </div>
+        `;
+      }).join('');
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function openPrivateChat(recipient, topic, initialMessage) {
+      const targetMember = members.find(m => recipient.includes(m.name.split(' ')[0])) || members[4];
+      document.getElementById('chat-council-name').textContent = `แชทส่วนตัวกับ ${targetMember.name}`;
+      document.getElementById('chat-council-role').textContent = `${targetMember.role} • ${topic}`;
+      const avatarEl = document.getElementById('chat-council-avatar');
+      avatarEl.innerHTML = targetMember.photo
+        ? `<img src="${targetMember.photo}" alt="${targetMember.name}" class="w-full h-full object-cover">`
+        : `<span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>`;
+
+      chatMessages.length = 0;
+      chatMessages.push({
+        from: 'user',
+        text: initialMessage,
+        time: 'เมื่อสักครู่'
+      });
+      chatMessages.push({
+        from: 'council',
+        senderLabel: targetMember.name.split(' ')[0],
+        text: `สวัสดีครับ ได้รับข้อความเรื่อง "${topic}" แล้วครับ สามารถพิมพ์คุยเพิ่มเติมในห้องแชทนี้ได้โดยไม่เปิดเผยตัวตนเลยครับ (แชทข้อความเท่านั้น)`,
+        time: 'เมื่อสักครู่'
+      });
+      renderChatMessages();
+      document.getElementById('private-chat-modal').showModal();
+    }
+
+    document.getElementById('private-chat-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('private-chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+      chatMessages.push({ from: 'user', text, time: 'ตอนนี้' });
+      input.value = '';
+      renderChatMessages();
+    });
+
+    document.getElementById('consultation-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ticket = 'TNW-' + Math.floor(110 + Math.random() * 889);
+      const isAnon = document.getElementById('consult-anon').checked;
+      const senderVal = document.getElementById('consult-sender').value.trim();
+      const recipient = document.getElementById('consult-recipient').value;
+      const topic = document.getElementById('consult-topic').value;
+      const message = document.getElementById('consult-message').value;
+
+      inboxMessages.unshift({
+        id: ticket,
+        recipient,
+        topic,
+        sender: isAnon || !senderVal ? 'ไม่ระบุตัวตน' : senderVal,
+        message,
+        time: 'เมื่อสักครู่'
+      });
+      document.getElementById('inbox-count').textContent = inboxMessages.length;
+      document.getElementById('consult-ticket').textContent = ticket;
+      document.getElementById('consult-success').classList.remove('hidden');
+      e.target.reset();
+      document.getElementById('consult-anon').checked = true;
+      showToast('ส่งข้อความแล้ว กำลังเปิดหน้าต่างแชทส่วนตัว...');
+      openPrivateChat(recipient, topic, message);
+    });
+
+    // Section navigation: supports both normal scrollable browsers and auto-height canvas iframes
+    const topLevelSections = ['hero-section', 'calendar', 'council', 'consult-merch-section'];
+    const sectionLabels = {
+      calendar: 'ปฏิทินกิจกรรมโรงเรียน',
+      council: 'ทำเนียบสภานักเรียน TNW',
+      consultation: 'กล่องคำปรึกษาส่วนตัว',
+      merch: 'พรีออเดอร์กระเป๋าผ้า TNW'
+    };
+
+    window.navigateSection = function(sectionId) {
+      const focusBar = document.getElementById('section-focus-bar');
+      const focusLabel = document.getElementById('section-focus-label');
+      const isScrollable = document.documentElement.scrollHeight > window.innerHeight + 30;
+
+      if (sectionId === 'top') {
+        topLevelSections.forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.classList.remove('hidden');
+        });
+        if (focusBar) focusBar.classList.add('hidden');
+        if (isScrollable) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        return;
+      }
+
+      const targetEl = document.getElementById(sectionId);
+      if (!targetEl) return;
+
+      if (isScrollable) {
+        topLevelSections.forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.classList.remove('hidden');
+        });
+        if (focusBar) focusBar.classList.add('hidden');
+        const y = Math.max(0, targetEl.getBoundingClientRect().top + window.scrollY - 72);
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      } else {
+        const parentId = (sectionId === 'consultation' || sectionId === 'merch') ? 'consult-merch-section' : sectionId;
+        topLevelSections.forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.classList.toggle('hidden', id !== parentId);
+        });
+        if (focusBar && focusLabel) {
+          focusLabel.textContent = 'กำลังแสดง: ' + (sectionLabels[sectionId] || sectionId);
+          focusBar.classList.remove('hidden');
+        }
+      }
+
+      targetEl.classList.add('ring-2', 'ring-light-primary');
+      setTimeout(() => {
+        targetEl.classList.remove('ring-2', 'ring-light-primary');
+      }, 1200);
+    };
+
+    document.getElementById('view-inbox-btn').addEventListener('click', () => {
+      const list = document.getElementById('inbox-list');
+      list.innerHTML = inboxMessages.map(msg => `
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-label-sm text-light-primary">${msg.id} • ถึง ${msg.recipient}</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant">${msg.time}</span>
+          </div>
+          <p class="font-label text-label-lg text-light-on-surface">${msg.topic} (จาก: ${msg.sender})</p>
+          <p class="font-body text-body-md text-light-on-surface-variant">${msg.message}</p>
+        </article>
+      `).join('');
+      document.getElementById('inbox-modal').showModal();
+    });
+
+    document.getElementById('open-preorder-btn').addEventListener('click', () => {
+      document.getElementById('preorder-modal').showModal();
+    });
+
+    document.getElementById('preorder-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('preorder-modal').close();
+      e.target.reset();
+      showToast('บันทึกการจองแล้ว กรุณาทัก LINE @newgentnw.shop เพื่อยืนยัน');
+    });
+
+    // Background Theme Switcher (White, Grey, Yellow, Yellow-Grey, Black)
+    const themeBtn = document.getElementById('theme-menu-btn');
+    const themePopover = document.getElementById('theme-menu-popover');
+    const heroSection = document.getElementById('hero-section');
+    const councilSection = document.getElementById('council');
+
+    const bgThemes = {
+      white: {
+        label: 'สีขาว',
+        body: 'bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container',
+        hero: 'relative overflow-hidden bg-light-surface-container-lowest border-b border-light-outline-variant transition-colors duration-surface-enter',
+        council: 'py-section bg-light-surface-container-low border-y border-light-outline-variant transition-colors duration-surface-enter'
+      },
+      grey: {
+        label: 'สีเทา',
+        body: 'bg-light-secondary-container text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container',
+        hero: 'relative overflow-hidden bg-light-secondary-container border-b border-light-outline-variant transition-colors duration-surface-enter',
+        council: 'py-section bg-light-surface-container-high border-y border-light-outline-variant transition-colors duration-surface-enter'
+      },
+      yellow: {
+        label: 'สีเหลือง',
+        body: 'bg-light-primary-container/30 text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container',
+        hero: 'relative overflow-hidden bg-light-primary-container/40 border-b border-light-outline-variant transition-colors duration-surface-enter',
+        council: 'py-section bg-light-primary-container/20 border-y border-light-outline-variant transition-colors duration-surface-enter'
+      },
+      'yellow-grey': {
+        label: 'สีเหลืองเทา',
+        body: 'bg-gradient-to-br from-light-primary-container/45 via-light-surface to-light-secondary-container text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container',
+        hero: 'relative overflow-hidden bg-gradient-to-br from-light-primary-container/50 to-light-secondary-container/75 border-b border-light-outline-variant shadow-sm transition-colors duration-surface-enter',
+        council: 'py-section bg-gradient-to-r from-light-secondary-container/65 to-light-primary-container/30 border-y border-light-outline-variant transition-colors duration-surface-enter'
+      },
+      'dark-yellow-grey': {
+        label: 'เหลืองเทาเข้ม',
+        body: 'bg-gradient-to-br from-dark-surface-container-high via-dark-surface to-dark-primary-container/35 text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container',
+        hero: 'relative overflow-hidden bg-gradient-to-br from-dark-surface-container-high via-dark-surface-container to-dark-primary-container/40 text-dark-on-surface border-b border-dark-outline-variant shadow-md transition-colors duration-surface-enter',
+        council: 'py-section bg-gradient-to-r from-dark-surface-container to-dark-primary-container/25 text-dark-on-surface border-y border-dark-outline-variant transition-colors duration-surface-enter'
+      },
+      black: {
+        label: 'สีดำ',
+        body: 'bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container',
+        hero: 'relative overflow-hidden bg-dark-surface-container-low text-dark-on-surface border-b border-dark-outline-variant shadow-md transition-colors duration-surface-enter',
+        council: 'py-section bg-dark-surface-container text-dark-on-surface border-y border-dark-outline-variant transition-colors duration-surface-enter'
+      }
+    };
+
+    themeBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isHidden = themePopover.classList.contains('hidden');
+      themePopover.classList.toggle('hidden', !isHidden);
+      themePopover.classList.toggle('flex', isHidden);
+      themeBtn.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!themePopover.contains(e.target) && !themeBtn.contains(e.target)) {
+        themePopover.classList.add('hidden');
+        themePopover.classList.remove('flex');
+        themeBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    function toggleDarkText(id, isDark, lightCls, darkCls) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      if (isDark) {
+        el.classList.remove(lightCls);
+        el.classList.add(darkCls);
+      } else {
+        el.classList.remove(darkCls);
+        el.classList.add(lightCls);
+      }
+    }
+
+    const themeChannel = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel('tnw_theme_sync') : null;
+
+    function applyTheme(key, notify = true, sync = true) {
+      const t = bgThemes[key];
+      if (!t) return;
+      const isBlack = key === 'black' || key === 'dark-yellow-grey';
+      document.body.className = t.body;
+      heroSection.className = t.hero;
+      councilSection.className = t.council;
+
+      // Ensure all direct-on-background headings, descriptions, and stats remain high-contrast in black theme
+      toggleDarkText('hero-title', isBlack, 'text-light-on-surface', 'text-dark-on-surface');
+      toggleDarkText('hero-desc', isBlack, 'text-light-on-surface-variant', 'text-dark-on-surface-variant');
+      toggleDarkText('hero-stats', isBlack, 'border-light-outline-variant', 'border-dark-outline-variant');
+      toggleDarkText('stat-events', isBlack, 'text-light-primary', 'text-dark-primary');
+      toggleDarkText('stat-members', isBlack, 'text-light-secondary', 'text-dark-secondary');
+      toggleDarkText('stat-secret', isBlack, 'text-light-tertiary', 'text-dark-tertiary');
+      toggleDarkText('stat-events-label', isBlack, 'text-light-on-surface-variant', 'text-dark-on-surface-variant');
+      toggleDarkText('stat-members-label', isBlack, 'text-light-on-surface-variant', 'text-dark-on-surface-variant');
+      toggleDarkText('stat-secret-label', isBlack, 'text-light-on-surface-variant', 'text-dark-on-surface-variant');
+      toggleDarkText('calendar-title', isBlack, 'text-light-on-surface', 'text-dark-on-surface');
+      toggleDarkText('calendar-desc', isBlack, 'text-light-on-surface-variant', 'text-dark-on-surface-variant');
+      toggleDarkText('council-title', isBlack, 'text-light-on-surface', 'text-dark-on-surface');
+      toggleDarkText('council-desc', isBlack, 'text-light-on-surface-variant', 'text-dark-on-surface-variant');
+      toggleDarkText('section-focus-label', isBlack, 'text-light-on-surface-variant', 'text-dark-on-surface-variant');
+
+      document.getElementById('theme-current-label').textContent = t.label;
+      themePopover.classList.add('hidden');
+      themePopover.classList.remove('flex');
+      themeBtn.setAttribute('aria-expanded', 'false');
+      if (sync) {
+        try { localStorage.setItem('tnw_theme_v1', key); } catch (e) {}
+        try { if (themeChannel) themeChannel.postMessage({ theme: key }); } catch (e) {}
+      }
+      if (notify) {
+        showToast(`เปลี่ยนธีมพื้นหลังเป็น ${t.label} แล้ว`);
+      }
+    }
+
+    if (themeChannel) {
+      themeChannel.addEventListener('message', (e) => {
+        if (e.data && e.data.theme && bgThemes[e.data.theme]) {
+          applyTheme(e.data.theme, false, false);
+        }
+      });
+    }
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'tnw_theme_v1' && e.newValue && bgThemes[e.newValue]) {
+        applyTheme(e.newValue, false, false);
+      }
+    });
+
+    document.querySelectorAll('.theme-option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        applyTheme(btn.dataset.theme, true, true);
+      });
+    });
+
+    // Floating Side Chat Widget ("คุยกับสภา")
+    const sideChatDrawer = document.getElementById('side-chat-drawer');
+    const sideChatToggle = document.getElementById('side-chat-toggle-btn');
+    const sideChatClose = document.getElementById('side-chat-close-btn');
+    const sideChatMessagesBox = document.getElementById('side-chat-messages');
+    const sideChatTarget = document.getElementById('side-chat-target');
+    const sideChatFeed = [
+      {
+        from: 'council',
+        sender: 'สภานักเรียนส่วนรวม',
+        text: 'สวัสดีครับ มีคำถาม เรื่องปรึกษา หรืออยากสอบถามกิจกรรมของสภา พิมพ์คุยในแชทนี้ได้เลยนะครับ (ไม่ระบุตัวตน • ข้อความเท่านั้น)',
+        time: 'พร้อมตอบ'
+      }
+    ];
+
+    function renderSideChat() {
+      sideChatMessagesBox.innerHTML = sideChatFeed.map(msg => {
+        const isUser = msg.from === 'user';
+        return `
+          <div class="flex flex-col ${isUser ? 'items-end' : 'items-start'}">
+            <div class="max-w-[85%] rounded-xl px-gutter-sm py-gutter-xs ${isUser ? 'bg-light-primary-container text-light-on-primary-container' : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface'}">
+              <p class="font-body text-body-md text-pretty">${msg.text}</p>
+            </div>
+            <span class="font-body text-label-sm text-light-on-surface-variant mt-gutter-xs">${isUser ? (guestNickname ? `คุณ (${guestNickname})` : 'คุณ (ไม่ระบุตัวตน)') : msg.sender} • ${msg.time}</span>
+          </div>
+        `;
+      }).join('');
+      sideChatMessagesBox.scrollTop = sideChatMessagesBox.scrollHeight;
+    }
+
+    function setSideChatOpen(open) {
+      sideChatDrawer.classList.toggle('hidden', !open);
+      sideChatDrawer.classList.toggle('flex', open);
+      sideChatToggle.setAttribute('aria-expanded', String(open));
+      if (open) {
+        renderSideChat();
+        document.getElementById('side-chat-input').focus();
+      }
+    }
+
+    sideChatToggle.addEventListener('click', () => {
+      const isOpen = !sideChatDrawer.classList.contains('hidden');
+      setSideChatOpen(!isOpen);
+    });
+
+    sideChatClose.addEventListener('click', () => setSideChatOpen(false));
+
+    document.getElementById('side-chat-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('side-chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+      const target = sideChatTarget.value;
+      sideChatFeed.push({ from: 'user', text, time: 'ตอนนี้' });
+      input.value = '';
+      renderSideChat();
+
+      setTimeout(() => {
+        sideChatFeed.push({
+          from: 'council',
+          sender: target,
+          text: `ได้รับข้อความแล้วครับ (${target}) จะรีบตอบกลับให้เร็วที่สุดนะครับ`,
+          time: 'เมื่อสักครู่'
+        });
+        renderSideChat();
+      }, 450);
+    });
+
+    // Guest Nickname Logic
+    function updateGuestNicknameUI() {
+      const label = document.getElementById('guest-nickname-label');
+      const consultSender = document.getElementById('consult-sender');
+      if (label) {
+        label.textContent = guestNickname ? guestNickname : 'ตั้งชื่อเล่น';
+      }
+      if (consultSender && guestNickname && !consultSender.value.trim()) {
+        consultSender.value = guestNickname;
+      }
+      updateAdminUI();
+      renderSideChat();
+    }
+
+    document.getElementById('guest-nickname-btn').addEventListener('click', () => {
+      const modal = document.getElementById('nickname-modal');
+      const input = document.getElementById('guest-nickname-input');
+      input.value = guestNickname;
+      modal.style.top = Math.max(80, (window.scrollY || 0) + 80) + 'px';
+      modal.showModal();
+      setTimeout(() => input.focus(), 50);
+    });
+
+    document.getElementById('nickname-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = document.getElementById('guest-nickname-input').value.trim();
+      guestNickname = val;
+      try {
+        if (guestNickname) localStorage.setItem('tnw_guest_nickname', guestNickname);
+        else localStorage.removeItem('tnw_guest_nickname');
+      } catch (err) {}
+      document.getElementById('nickname-modal').close();
+      updateGuestNicknameUI();
+      showToast(guestNickname ? `ตั้งชื่อเล่นเป็น "${guestNickname}" แล้ว` : 'ตั้งค่าเป็นไม่ระบุตัวตนแล้ว');
+    });
+
+    document.getElementById('clear-nickname-btn').addEventListener('click', () => {
+      guestNickname = '';
+      try { localStorage.removeItem('tnw_guest_nickname'); } catch (err) {}
+      const consultSender = document.getElementById('consult-sender');
+      if (consultSender) consultSender.value = '';
+      document.getElementById('nickname-modal').close();
+      updateGuestNicknameUI();
+      showToast('ล้างชื่อเล่นแล้ว (ไม่ระบุตัวตน)');
+    });
+
+    // Scroll Reveal Animation Observer
+    function observeScrollCards() {
+      const cards = document.querySelectorAll('.scroll-card');
+      if (!('IntersectionObserver' in window)) {
+        cards.forEach(c => c.classList.add('is-visible'));
+        return;
+      }
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+      cards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          card.classList.add('is-visible');
+        } else {
+          obs.observe(card);
+        }
+      });
+    }
+
+    // Initialize with saved theme or Yellow-Grey default
+    let savedTheme = 'yellow-grey';
+    try { savedTheme = localStorage.getItem('tnw_theme_v1') || 'yellow-grey'; } catch (e) {}
+    applyTheme(bgThemes[savedTheme] ? savedTheme : 'yellow-grey', false, false);
+    renderCalendar();
+    updateGuestNicknameUI();
+    observeScrollCards();
+  </script>
+
+
+</body></html>

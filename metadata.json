@@ -1,0 +1,6 @@
+{
+  "name": "NEW GEN TNW",
+  "description": "เว็บไซต์พอร์ทัลกลางสภานักเรียน NEW GEN TNW ปฏิทินกิจกรรม ทำเนียบสภานักเรียน กล่องคำปรึกษาส่วนตัว และพรีออเดอร์กระเป๋าผ้า TNW",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
